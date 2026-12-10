@@ -1,0 +1,34 @@
+{%- comment -%}
+  Renders the advisories in _data/bug_advisories.yml, styled like the publication list.
+{%- endcomment -%}
+<div class="publications">
+  <ol class="bibliography">
+    {%- for advisory in site.data.bug_advisories -%}
+      <li>
+        <div class="row">
+          <div class="col col-sm-2 abbr">
+            <abbr class="badge rounded w-100">{{ advisory.id | split: '-' | first }}</abbr>
+          </div>
+          <div id="{{ advisory.id }}" class="col col-sm-10">
+            <div class="title">
+              <a href="{{ advisory.url }}" target="_blank" rel="noopener noreferrer">{{ advisory.id }}</a>
+            </div>
+            <div class="author">{{ advisory.title }}</div>
+            <div class="periodical">
+              <em>{{ advisory.project }}</em>
+              {%- if advisory.year %}, {{ advisory.year }}{% endif -%}
+              {%- if advisory.severity %}, {{ advisory.severity }}{% endif -%}
+            </div>
+            <div class="links">
+              {%- for link in advisory.links -%}
+                <a href="{{ link[1] }}" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener noreferrer">
+                  {{- link[0] -}}
+                </a>
+              {%- endfor -%}
+            </div>
+          </div>
+        </div>
+      </li>
+    {%- endfor -%}
+  </ol>
+</div>

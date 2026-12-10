@@ -1,0 +1,2863 @@
+{
+ "last_updated": "2026-12-10",
+ "projects": [
+  {
+   "key": "llvm",
+   "name": "LLVM",
+   "tracker": "https://github.com/llvm/llvm-project/issues?q=is%3Aissue+author%3AChoKyuWon",
+   "bugs": [
+    {
+     "id": "#250467",
+     "title": "[TailCallElim] A self-call receiving an `llvm.structured.alloca` pointer is marked `tail` and eliminated",
+     "url": "https://github.com/llvm/llvm-project/issues/250467",
+     "date": "2026-12-09",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#250466",
+     "title": "[MachineCombiner] Accumulator-chain reassociation drops branches of the reduction tree when -acc-max-width is above 3",
+     "url": "https://github.com/llvm/llvm-project/issues/250466",
+     "date": "2026-12-09",
+     "status": "reported",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#250465",
+     "title": "[MemoryBuiltins] `llvm.objectsize` uses the `posix_memalign` size of a `nobuiltin` call",
+     "url": "https://github.com/llvm/llvm-project/issues/250465",
+     "date": "2026-12-09",
+     "status": "reported",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#250464",
+     "title": "[MergeFunctions] Functions with different personality functions are merged",
+     "url": "https://github.com/llvm/llvm-project/issues/250464",
+     "date": "2026-12-09",
+     "status": "reported",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#250463",
+     "title": "[MergeFunctions] Functions with different `!type` metadata are merged, so `llvm.type.test` on the removed one becomes false",
+     "url": "https://github.com/llvm/llvm-project/issues/250463",
+     "date": "2026-12-09",
+     "status": "reported",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#250269",
+     "title": "[RelLookupTableConverter] Relative offset is shifted in the narrow GEP index type (`shl i8`), so index 64 loads entry 0",
+     "url": "https://github.com/llvm/llvm-project/issues/250269",
+     "date": "2026-12-08",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#250268",
+     "title": "[RelLookupTableConverter] Shifts the raw GEP index although an offset without `nuw`/`nusw` can wrap onto a table slot",
+     "url": "https://github.com/llvm/llvm-project/issues/250268",
+     "date": "2026-12-08",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#250267",
+     "title": "[GCOVProfiling] `nobuiltin` call to an internal `@fork` is replaced with a call to `__gcov_fork`",
+     "url": "https://github.com/llvm/llvm-project/issues/250267",
+     "date": "2026-12-08",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#250266",
+     "title": "[ScalarizeMaskedMemIntrin] Histogram scalarization branches on an `undef` mask lane",
+     "url": "https://github.com/llvm/llvm-project/issues/250266",
+     "date": "2026-12-08",
+     "status": "reported",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#250265",
+     "title": "[Hexagon] Volatile memcpy loop idiom calls hexagon_memcpy_forward_vp4cp4n2 with a destination that is not 4-byte aligned",
+     "url": "https://github.com/llvm/llvm-project/issues/250265",
+     "date": "2026-12-08",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#250117",
+     "title": "[Mips][GlobalISel] fabs is selected to abs.s with +soft-float and outside abs2008 mode",
+     "url": "https://github.com/llvm/llvm-project/issues/250117",
+     "date": "2026-12-08",
+     "status": "reported",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#250116",
+     "title": "[InterleavedLoadCombine] GEP element size of 2^32 bytes is truncated to 0, so loads 4 GiB apart are combined as adjacent",
+     "url": "https://github.com/llvm/llvm-project/issues/250116",
+     "date": "2026-12-08",
+     "status": "reported",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#250115",
+     "title": "[AArch64] RedundantCopyElimination erases a 32-bit zero COPY that also clears the upper half of X0",
+     "url": "https://github.com/llvm/llvm-project/issues/250115",
+     "date": "2026-12-08",
+     "status": "reported",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#250114",
+     "title": "[GVN] Load 4294967297 bytes into a memcpy from a constant global is folded from byte 1",
+     "url": "https://github.com/llvm/llvm-project/issues/250114",
+     "date": "2026-12-08",
+     "status": "reported",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#250113",
+     "title": "[MIRCanonicalizer] Copy propagation replaces a use of the COPY destination that the COPY does not reach",
+     "url": "https://github.com/llvm/llvm-project/issues/250113",
+     "date": "2026-12-08",
+     "status": "reported",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#249855",
+     "title": "[GlobalSplit] Splitting a global larger than 4 GiB drops its `!type` metadata, so `llvm.type.test` becomes false",
+     "url": "https://github.com/llvm/llvm-project/issues/249855",
+     "date": "2026-12-07",
+     "status": "reported",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#249854",
+     "title": "[InferAttrs] Library attributes inferred for `strlen` let DCE delete a `nobuiltin` call",
+     "url": "https://github.com/llvm/llvm-project/issues/249854",
+     "date": "2026-12-07",
+     "status": "reported",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#249853",
+     "title": "[IR] FixedPointBuilder scales by 0.0 or +inf for fixed-point scales outside the range of double",
+     "url": "https://github.com/llvm/llvm-project/issues/249853",
+     "date": "2026-12-07",
+     "status": "reported",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#249852",
+     "title": "[InstSimplify] gep-of-pointer-difference fold looks through `llvm.launder.invariant.group`",
+     "url": "https://github.com/llvm/llvm-project/issues/249852",
+     "date": "2026-12-07",
+     "status": "reported",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#249851",
+     "title": "[GlobalOpt] Global shared by concurrent calls of a `norecurse` function is localized to an alloca",
+     "url": "https://github.com/llvm/llvm-project/issues/249851",
+     "date": "2026-12-07",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#249735",
+     "title": "[InstCombine] `wcslen` of a non-inbounds GEP is folded to `len - i` although the scaled index can wrap back into the string",
+     "url": "https://github.com/llvm/llvm-project/issues/249735",
+     "date": "2026-12-07",
+     "status": "reported",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#249734",
+     "title": "[InstCombine] `pow(exp(x), y) -> exp(x * y)` fold ignores a `nobuiltin` call to `exp`",
+     "url": "https://github.com/llvm/llvm-project/issues/249734",
+     "date": "2026-12-07",
+     "status": "reported",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#249732",
+     "title": "[SandboxVectorizer] LoadStoreVec merges two `<134217728 x i16>` copies and an `i16` copy into one `<1 x i16>` copy",
+     "url": "https://github.com/llvm/llvm-project/issues/249732",
+     "date": "2026-12-07",
+     "status": "reported",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#249731",
+     "title": "[SandboxVectorizer] LoadStoreVec replaces two `unordered` atomic loads with a non-atomic `<2 x i64>` load",
+     "url": "https://github.com/llvm/llvm-project/issues/249731",
+     "date": "2026-12-07",
+     "status": "reported",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#249730",
+     "title": "[SandboxVectorizer] LoadStoreVec merges two `i4` loads of the same byte into one `<2 x i4>` load",
+     "url": "https://github.com/llvm/llvm-project/issues/249730",
+     "date": "2026-12-07",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#249729",
+     "title": "[SandboxVectorizer] LoadStoreVec hoists a load above a `memory(none)` call that does not return",
+     "url": "https://github.com/llvm/llvm-project/issues/249729",
+     "date": "2026-12-07",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#249580",
+     "title": "[AllocToken] A `nobuiltin` call to a user-defined `posix_memalign` is redirected to `__alloc_token_posix_memalign`",
+     "url": "https://github.com/llvm/llvm-project/issues/249580",
+     "date": "2026-12-07",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#249579",
+     "title": "[MemProf] Masked store instrumentation branches on an unfrozen `undef` mask lane",
+     "url": "https://github.com/llvm/llvm-project/issues/249579",
+     "date": "2026-12-07",
+     "status": "reported",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#249578",
+     "title": "[DFSan] With `-dfsan-preserve-alignment`, the shadow byte at offset 1 keeps the `align 2` of the application access",
+     "url": "https://github.com/llvm/llvm-project/issues/249578",
+     "date": "2026-12-07",
+     "status": "reported",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#249577",
+     "title": "[nsan] A `nobuiltin` call to a user-defined `sinf` gets an `llvm.sin` shadow and a false report",
+     "url": "https://github.com/llvm/llvm-project/issues/249577",
+     "date": "2026-12-07",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#249576",
+     "title": "[ASan] Strided VP load/store instrumentation zero-extends a narrow stride, so a negative stride checks the wrong addresses",
+     "url": "https://github.com/llvm/llvm-project/issues/249576",
+     "date": "2026-12-07",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#249462",
+     "title": "[InstCombine] `guard(a); guard(b)` -> `guard(a & b)` lets poison in `b` reach the merged guard when `a` is false",
+     "url": "https://github.com/llvm/llvm-project/issues/249462",
+     "date": "2026-12-06",
+     "status": "fixed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#249461",
+     "title": "[InstCombine] `select(mask, masked.load(p, mask, 0), 0)` fold keeps the load's `range`, so the zero lanes become poison",
+     "url": "https://github.com/llvm/llvm-project/issues/249461",
+     "date": "2026-12-06",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#249460",
+     "title": "[InstCombine] inttoptr(add(ptrtoint)) to GEP fold ignores an index width smaller than the pointer width",
+     "url": "https://github.com/llvm/llvm-project/issues/249460",
+     "date": "2026-12-06",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#249459",
+     "title": "[InstCombine] `fcmp (fpext X to ppc_fp128), C` is narrowed to `double` although `C` has a nonzero low double",
+     "url": "https://github.com/llvm/llvm-project/issues/249459",
+     "date": "2026-12-06",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#249458",
+     "title": "[InstCombine] Narrowing `fptrunc (frem (fpext bfloat), (fpext half))` truncates the `bfloat` operand to `half`",
+     "url": "https://github.com/llvm/llvm-project/issues/249458",
+     "date": "2026-12-06",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#248641",
+     "title": "[LoopFlatten] An outer PHI used directly in the inner loop is updated every flattened iteration",
+     "url": "https://github.com/llvm/llvm-project/issues/248641",
+     "date": "2026-12-03",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#248640",
+     "title": "[FlattenCFG] Merging if-regions transfers `!invariant.group` metadata to the other path",
+     "url": "https://github.com/llvm/llvm-project/issues/248640",
+     "date": "2026-12-03",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#248639",
+     "title": "[DXILFlattenArrays] A ConstantExpr GEP stored as a value becomes the store destination",
+     "url": "https://github.com/llvm/llvm-project/issues/248639",
+     "date": "2026-12-03",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#248638",
+     "title": "[DXILFlattenArrays] Flattening drops a byte offset that is not element-aligned",
+     "url": "https://github.com/llvm/llvm-project/issues/248638",
+     "date": "2026-12-03",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#248637",
+     "title": "[InstCombine] Commuting `fptrunc` with `fneg` changes +0 to -0 under positive-zero denormal mode",
+     "url": "https://github.com/llvm/llvm-project/issues/248637",
+     "date": "2026-12-03",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#248559",
+     "title": "[NaryReassociate] Vector GEP reassociation uses the scalar allocation size as the lane stride",
+     "url": "https://github.com/llvm/llvm-project/issues/248559",
+     "date": "2026-12-03",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#248557",
+     "title": "[Hexagon] Polynomial-multiply loop idiom uses an iteration count of zero for a symbolic trip count",
+     "url": "https://github.com/llvm/llvm-project/issues/248557",
+     "date": "2026-12-03",
+     "status": "reported",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#248556",
+     "title": "[ARM] Parallel DSP widens a load across a non-returning readonly call",
+     "url": "https://github.com/llvm/llvm-project/issues/248556",
+     "date": "2026-12-03",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#248555",
+     "title": "[X86] Interleaved store lowering treats a poison leading mask lane as an unsigned index",
+     "url": "https://github.com/llvm/llvm-project/issues/248555",
+     "date": "2026-12-03",
+     "status": "reported",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#248554",
+     "title": "[AVR] Function aliases use data-address relocations when materialized for indirect calls",
+     "url": "https://github.com/llvm/llvm-project/issues/248554",
+     "date": "2026-12-03",
+     "status": "fixed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#240250",
+     "title": "[LoopFlatten] gep+gep is rewritten to a GEP indexed by the narrow flattened IV, which passes the signed maximum and is sign-extended to a negative offset",
+     "url": "https://github.com/llvm/llvm-project/issues/240250",
+     "date": "2026-11-09",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#240249",
+     "title": "[GlobalSplit] Split globals lose the original global's `thread_local` mode, so per-thread storage becomes shared",
+     "url": "https://github.com/llvm/llvm-project/issues/240249",
+     "date": "2026-11-09",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#237873",
+     "title": "[LoopUnroll] Runtime multi-exit unrolling expands a guarded udiv into the preheader",
+     "url": "https://github.com/llvm/llvm-project/issues/237873",
+     "date": "2026-11-02",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#237872",
+     "title": "[LSR] OptimizeMax exposes poison from an unselected max operand in the loop exit condition",
+     "url": "https://github.com/llvm/llvm-project/issues/237872",
+     "date": "2026-11-02",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#237871",
+     "title": "[CodeGenPrepare] A `nobuiltin` call to a module-defined `__memset_chk` is replaced with `llvm.memset`",
+     "url": "https://github.com/llvm/llvm-project/issues/237871",
+     "date": "2026-11-02",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#237870",
+     "title": "[Attributor] Argument privatization stores packed-struct fields into the private copy with the field type's ABI alignment",
+     "url": "https://github.com/llvm/llvm-project/issues/237870",
+     "date": "2026-11-02",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#237869",
+     "title": "[Attributor] A negative GEP offset is clamped to 0, so `%p - 1` inherits the dereferenceable bytes of `%p`",
+     "url": "https://github.com/llvm/llvm-project/issues/237869",
+     "date": "2026-11-02",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#237868",
+     "title": "[ASan] findStoresToUninstrumentedArgAllocas moves an argument store above an earlier store to the same alloca",
+     "url": "https://github.com/llvm/llvm-project/issues/237868",
+     "date": "2026-11-02",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#237704",
+     "title": "[SimpleLoopUnswitch] Partial unswitching omits freeze using facts from an in-loop branch",
+     "url": "https://github.com/llvm/llvm-project/issues/237704",
+     "date": "2026-11-01",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#237703",
+     "title": "[OpenMPOpt] Deduplicating omp_get_partition_place_nums replaces the output buffer with a constant ident_t",
+     "url": "https://github.com/llvm/llvm-project/issues/237703",
+     "date": "2026-11-01",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#237702",
+     "title": "[IndVarSimplify] Congruent IV elimination keeps `nsw` on the wide increment when the narrow IV only matches its truncation",
+     "url": "https://github.com/llvm/llvm-project/issues/237702",
+     "date": "2026-11-01",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#237543",
+     "title": "[VectorCombine] Narrowing a phi of shuffles turns defined lanes into poison when a mask selects the second operand",
+     "url": "https://github.com/llvm/llvm-project/issues/237543",
+     "date": "2026-10-31",
+     "status": "fixed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#237542",
+     "title": "[DAGCombiner] `fmul (fmul X, C1), C2` is folded to `fmul X, C1*C2` when only the outer fmul has `reassoc`",
+     "url": "https://github.com/llvm/llvm-project/issues/237542",
+     "date": "2026-10-31",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#237541",
+     "title": "[DAGCombiner] `(fadd (fmul x, c), x) -> (fmul x, c+1)` checks `reassoc` only on the fadd, turning `+Inf * 0.0 + +Inf` into +Inf instead of NaN",
+     "url": "https://github.com/llvm/llvm-project/issues/237541",
+     "date": "2026-10-31",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#237539",
+     "title": "[DAGCombiner] `(fmul (fadd x, 1.0), y) -> fma(x, y, y)` requires `ninf` only on the fadd, so `y = +Inf` gives NaN",
+     "url": "https://github.com/llvm/llvm-project/issues/237539",
+     "date": "2026-10-31",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#237538",
+     "title": "[DAGCombiner] A widened load keeps invariant.load from only its first half",
+     "url": "https://github.com/llvm/llvm-project/issues/237538",
+     "date": "2026-10-31",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#237382",
+     "title": "[SafeStack] Copying a zero-size byval argument to the unsafe stack reads one byte past the argument",
+     "url": "https://github.com/llvm/llvm-project/issues/237382",
+     "date": "2026-10-30",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#237381",
+     "title": "[ComplexDeinterleaving] Single reduction matches `add %acc, %x` as the bare accumulator PHI and drops `%x`",
+     "url": "https://github.com/llvm/llvm-project/issues/237381",
+     "date": "2026-10-30",
+     "status": "fixed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#237380",
+     "title": "[ComplexDeinterleaving] isDeinterleavingMask checks only half of the mask, so splat-lane shuffles are folded to their input",
+     "url": "https://github.com/llvm/llvm-project/issues/237380",
+     "date": "2026-10-30",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#237379",
+     "title": "[DFAJumpThreading] Select unfolding branches on the select condition without freezing it",
+     "url": "https://github.com/llvm/llvm-project/issues/237379",
+     "date": "2026-10-30",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#237378",
+     "title": "[LoopFlatten] Outer increment keeps `nsw` while it counts up to a flattened trip count above the signed maximum",
+     "url": "https://github.com/llvm/llvm-project/issues/237378",
+     "date": "2026-10-30",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#237092",
+     "title": "[AssumeBundleBuilder] assume-builder and assume-simplify still raise the alignment of an `align` bundle with an offset (left over from #202890)",
+     "url": "https://github.com/llvm/llvm-project/issues/237092",
+     "date": "2026-10-30",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#237089",
+     "title": "[FunctionSpecialization] Promoting an `alloca i64` with an `i32` store creates a 4-byte global for the 8-byte object",
+     "url": "https://github.com/llvm/llvm-project/issues/237089",
+     "date": "2026-10-30",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#237086",
+     "title": "[InterleavedAccess] replaceBinOpShuffles pushes a shuffle with a poison mask lane into a `udiv`, giving it a poison divisor lane",
+     "url": "https://github.com/llvm/llvm-project/issues/237086",
+     "date": "2026-10-30",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#237085",
+     "title": "[GVNHoist] Hoisted nested GEP keeps `nuw` that the other path's nested GEP does not have",
+     "url": "https://github.com/llvm/llvm-project/issues/237085",
+     "date": "2026-10-30",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#236935",
+     "title": "[SandboxVectorizer] Truncating pointer distances to int merges stores 2^32 + 1 bytes apart",
+     "url": "https://github.com/llvm/llvm-project/issues/236935",
+     "date": "2026-10-29",
+     "status": "reported",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#236934",
+     "title": "[Attributor] AAIsDead deletes a non-returning call and exposes unreachable",
+     "url": "https://github.com/llvm/llvm-project/issues/236934",
+     "date": "2026-10-29",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#236933",
+     "title": "[AggressiveInstCombine] Load merging reads past an object before a non-returning call",
+     "url": "https://github.com/llvm/llvm-project/issues/236933",
+     "date": "2026-10-29",
+     "status": "reported",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#236581",
+     "title": "[GVNHoist] Hoisted `mul nsw` replaces `extractvalue (smul.with.overflow)` without dropping `nsw`",
+     "url": "https://github.com/llvm/llvm-project/issues/236581",
+     "date": "2026-10-28",
+     "status": "fixed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#236580",
+     "title": "[CodeExtractor] Hoisted lifetime.end of a sunk alloca is placed before the backedge of an extracted loop",
+     "url": "https://github.com/llvm/llvm-project/issues/236580",
+     "date": "2026-10-28",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#236579",
+     "title": "[LoopBoundSplit] Expanding a dead split bound introduces division by zero in the preheader",
+     "url": "https://github.com/llvm/llvm-project/issues/236579",
+     "date": "2026-10-28",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#236578",
+     "title": "[SpeculativeExecution] Hoisting a speculatable call preserves UB-implying argument attributes",
+     "url": "https://github.com/llvm/llvm-project/issues/236578",
+     "date": "2026-10-28",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#236577",
+     "title": "[GlobalSplit] Splitting adjacent members changes a defined inrange boundary comparison",
+     "url": "https://github.com/llvm/llvm-project/issues/236577",
+     "date": "2026-10-28",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#236130",
+     "title": "[IPSCCP] Readonly `byval` argument is propagated as the caller's pointer",
+     "url": "https://github.com/llvm/llvm-project/issues/236130",
+     "date": "2026-10-27",
+     "status": "fixed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#236129",
+     "title": "[LoopSink] Sinking a preheader freeze into the loop allows its value to change between iterations",
+     "url": "https://github.com/llvm/llvm-project/issues/236129",
+     "date": "2026-10-27",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#236128",
+     "title": "[IRNormalizer] `normalize` moves a load below a store to the same address",
+     "url": "https://github.com/llvm/llvm-project/issues/236128",
+     "date": "2026-10-27",
+     "status": "fixed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#235954",
+     "title": "[MergedLoadStoreMotion] Merging pointer and integer stores drops pointer provenance",
+     "url": "https://github.com/llvm/llvm-project/issues/235954",
+     "date": "2026-10-26",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#235953",
+     "title": "[LoopTermFold] A poison induction step becomes a branch condition",
+     "url": "https://github.com/llvm/llvm-project/issues/235953",
+     "date": "2026-10-26",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#235952",
+     "title": "[GlobalSplit] An inrange GEP into a member's padding keeps inbounds when rebased onto the smaller split global",
+     "url": "https://github.com/llvm/llvm-project/issues/235952",
+     "date": "2026-10-26",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#235899",
+     "title": "[MIRCanonicalizer] Sorting defs for a common user moves ADC above the ADD that supplies its carry",
+     "url": "https://github.com/llvm/llvm-project/issues/235899",
+     "date": "2026-10-26",
+     "status": "reported",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#235898",
+     "title": "[MIRCanonicalizer] Physical-register use is hoisted above an operand-0 definition",
+     "url": "https://github.com/llvm/llvm-project/issues/235898",
+     "date": "2026-10-26",
+     "status": "reported",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#235897",
+     "title": "[SafeStack] 32-bit StackLayout offsets wrap above 4 GiB and overlap live allocas",
+     "url": "https://github.com/llvm/llvm-project/issues/235897",
+     "date": "2026-10-26",
+     "status": "reported",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#235884",
+     "title": "[OpenMPOpt] omp_in_final is deduplicated across an inlined undeferred final task",
+     "url": "https://github.com/llvm/llvm-project/issues/235884",
+     "date": "2026-10-26",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#235881",
+     "title": "[SafeStack] Static unsafe-stack offsets wrap for frames larger than 2 GiB",
+     "url": "https://github.com/llvm/llvm-project/issues/235881",
+     "date": "2026-10-26",
+     "status": "reported",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#235651",
+     "title": "[SelectionDAG] gc.statepoint call to a variadic callee omits the x86-64 SysV %al argument",
+     "url": "https://github.com/llvm/llvm-project/issues/235651",
+     "date": "2026-10-26",
+     "status": "reported",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#235650",
+     "title": "[RealtimeSanitizer] Instrumenting a naked function clobbers its incoming argument register",
+     "url": "https://github.com/llvm/llvm-project/issues/235650",
+     "date": "2026-10-26",
+     "status": "reported",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#235649",
+     "title": "[LoopLoadElim] Iteration-0 load is hoisted into the preheader above a call in the header that never returns",
+     "url": "https://github.com/llvm/llvm-project/issues/235649",
+     "date": "2026-10-26",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#235648",
+     "title": "[SelectionDAG] Folding a NaN/sqrt select changes the selected NaN's bits",
+     "url": "https://github.com/llvm/llvm-project/issues/235648",
+     "date": "2026-10-26",
+     "status": "reported",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#235647",
+     "title": "[StackColoring] Merge of slots started on separate setjmp branches clobbers a live object after longjmp",
+     "url": "https://github.com/llvm/llvm-project/issues/235647",
+     "date": "2026-10-26",
+     "status": "reported",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#235469",
+     "title": "[SelectionDAG] BaseIndexOffset does not wrap constant offsets at the pointer width, so an address and itself are NoAlias on i386",
+     "url": "https://github.com/llvm/llvm-project/issues/235469",
+     "date": "2026-10-25",
+     "status": "reported",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#235468",
+     "title": "[X86][GlobalISel] musttail call is lowered as an ordinary call",
+     "url": "https://github.com/llvm/llvm-project/issues/235468",
+     "date": "2026-10-25",
+     "status": "reported",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#235467",
+     "title": "[GlobalISel] LoadStoreOpt merges noncontiguous stores after excluding an aliasing store",
+     "url": "https://github.com/llvm/llvm-project/issues/235467",
+     "date": "2026-10-25",
+     "status": "fixed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#235466",
+     "title": "[SROA] PHI load speculation introduces UB before a non-returning memory(none) call",
+     "url": "https://github.com/llvm/llvm-project/issues/235466",
+     "date": "2026-10-25",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#235385",
+     "title": "[InstCombine] Replacing an entry-block freeze(poison) with a loop-varying select arm changes the result",
+     "url": "https://github.com/llvm/llvm-project/issues/235385",
+     "date": "2026-10-25",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#235384",
+     "title": "[InstCombine] Narrowing an aggregate load through extractvalue incorrectly increases alignment",
+     "url": "https://github.com/llvm/llvm-project/issues/235384",
+     "date": "2026-10-25",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#235381",
+     "title": "[MemCpyOpt] Hoists an unreachable aggregate store above a noreturn call",
+     "url": "https://github.com/llvm/llvm-project/issues/235381",
+     "date": "2026-10-25",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#235380",
+     "title": "[InstCombine] Negator reuses a cached nsw negation for a non-nsw request",
+     "url": "https://github.com/llvm/llvm-project/issues/235380",
+     "date": "2026-10-25",
+     "status": "fixed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#235379",
+     "title": "[DAGCombiner] `X - (X + Y) -> -Y` fold checks `reassoc` only on the fsub, not on the inner fadd",
+     "url": "https://github.com/llvm/llvm-project/issues/235379",
+     "date": "2026-10-25",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#235378",
+     "title": "[FixIrreducible] `reconnectPhis` replaces a guard PHI of moved `undef` values with `poison`",
+     "url": "https://github.com/llvm/llvm-project/issues/235378",
+     "date": "2026-10-25",
+     "status": "fixed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#235377",
+     "title": "[ExpandIRInsts] frem expansion branches on `fabs(x) > fabs(y)` without freezing the operands",
+     "url": "https://github.com/llvm/llvm-project/issues/235377",
+     "date": "2026-10-25",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#235318",
+     "title": "[SimplifyCFG] Switch lookup table is one entry short for a full-range index, turning the default result into poison",
+     "url": "https://github.com/llvm/llvm-project/issues/235318",
+     "date": "2026-10-24",
+     "status": "fixed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#235317",
+     "title": "[GlobalISel] Constant folding llvm.sqrt.f80 through double loses extended precision",
+     "url": "https://github.com/llvm/llvm-project/issues/235317",
+     "date": "2026-10-24",
+     "status": "reported",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#235316",
+     "title": "[ComplexDeinterleaving] Single-reduction path replaces a non-add-reduction user of the accumulator with llvm.vector.reduce.add",
+     "url": "https://github.com/llvm/llvm-project/issues/235316",
+     "date": "2026-10-24",
+     "status": "fixed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#235315",
+     "title": "[SelectionDAG] Store merging fuses `p[sext(x + 1)]` and `p[sext(x + 2)]` into one i16 store although the i8 add wraps",
+     "url": "https://github.com/llvm/llvm-project/issues/235315",
+     "date": "2026-10-24",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#235314",
+     "title": "[GlobalISel] IRTranslator returns the destination when inserting a one-element vector into a one-element vector",
+     "url": "https://github.com/llvm/llvm-project/issues/235314",
+     "date": "2026-10-24",
+     "status": "fixed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#235005",
+     "title": "[GlobalISel] matchLoadOrCombine compares byte offsets with narrow-load indices and merges overlapping i16 loads into an i32 load",
+     "url": "https://github.com/llvm/llvm-project/issues/235005",
+     "date": "2026-10-23",
+     "status": "reported",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#234750",
+     "title": "[ExpandIRInsts] uitofp/sitofp of a wide integer to bfloat is rounded to float first, so the result can be off by one ulp",
+     "url": "https://github.com/llvm/llvm-project/issues/234750",
+     "date": "2026-10-22",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#234748",
+     "title": "[Attributor] Load through a pointer with two possible offsets is folded to the low half of a wider store",
+     "url": "https://github.com/llvm/llvm-project/issues/234748",
+     "date": "2026-10-22",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#234747",
+     "title": "[GlobalSplit] Split globals do not keep the original global's alignment, so rewritten accesses become misaligned",
+     "url": "https://github.com/llvm/llvm-project/issues/234747",
+     "date": "2026-10-22",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#234746",
+     "title": "[CodeExtractor] Escaping alloca is sunk into the outlined function although it is still alive after the region",
+     "url": "https://github.com/llvm/llvm-project/issues/234746",
+     "date": "2026-10-22",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#234744",
+     "title": "[LoopFlatten] Outer `icmp slt` is kept against a flattened trip count that only fits the unsigned range, so the loop exits after one iteration",
+     "url": "https://github.com/llvm/llvm-project/issues/234744",
+     "date": "2026-10-22",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#234742",
+     "title": "[VectorCombine] scalarizeExtExtract omits the freeze when two extracts of the same lane use different index types",
+     "url": "https://github.com/llvm/llvm-project/issues/234742",
+     "date": "2026-10-22",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#234741",
+     "title": "[MoveAutoInit] Auto-init memcpy is sunk past a store to its source",
+     "url": "https://github.com/llvm/llvm-project/issues/234741",
+     "date": "2026-10-22",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#234556",
+     "title": "[InstCombine] Store of an aggregate built from a vector with non-byte-sized elements is rewritten as a bit-packed vector store",
+     "url": "https://github.com/llvm/llvm-project/issues/234556",
+     "date": "2026-10-22",
+     "status": "reported",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#234550",
+     "title": "[LoopBoundSplit] Exit compare with the IV on the right-hand side gets the IV replaced by the new bound",
+     "url": "https://github.com/llvm/llvm-project/issues/234550",
+     "date": "2026-10-22",
+     "status": "reported",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#234549",
+     "title": "[CodeGenPrepare] Dominating-compare fold swaps the arms of a select that also uses the compare as a value",
+     "url": "https://github.com/llvm/llvm-project/issues/234549",
+     "date": "2026-10-22",
+     "status": "reported",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#234546",
+     "title": "[LoopFlatten] Outer-loop load is re-executed on every flattened iteration and reads the inner loop's store",
+     "url": "https://github.com/llvm/llvm-project/issues/234546",
+     "date": "2026-10-22",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#234334",
+     "title": "[TailCallElim] byval copy-back for the eliminated self-call overwrites the argument before a trailing load of it",
+     "url": "https://github.com/llvm/llvm-project/issues/234334",
+     "date": "2026-10-21",
+     "status": "fixed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#234330",
+     "title": "[InstCombine] extractelement of a bitcast insertelement reads the wrong bits when the lane counts are not multiples",
+     "url": "https://github.com/llvm/llvm-project/issues/234330",
+     "date": "2026-10-21",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#234329",
+     "title": "[TypePromotion] Promoted `icmp` keeps `samesign`, so a defined compare becomes poison",
+     "url": "https://github.com/llvm/llvm-project/issues/234329",
+     "date": "2026-10-21",
+     "status": "fixed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#234328",
+     "title": "[ArgPromotion] Self-recursive call passes the promoted entry value after the function stored to the argument's memory",
+     "url": "https://github.com/llvm/llvm-project/issues/234328",
+     "date": "2026-10-21",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#234325",
+     "title": "[GlobalOpt] Call that only passes `@__cxa_atexit` as an argument is deleted as an empty atexit registration",
+     "url": "https://github.com/llvm/llvm-project/issues/234325",
+     "date": "2026-10-21",
+     "status": "fixed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#234049",
+     "title": "[IndVarSimplify] LFTR switches the exit test to a dynamically dead IV and keeps `nuw` that wraps on its first increment",
+     "url": "https://github.com/llvm/llvm-project/issues/234049",
+     "date": "2026-10-21",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#234047",
+     "title": "[Inliner] byval copy of x86_fp80 is sized with the store size (10 bytes) instead of the allocation size (16 bytes)",
+     "url": "https://github.com/llvm/llvm-project/issues/234047",
+     "date": "2026-10-21",
+     "status": "fixed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#234046",
+     "title": "[LoopVectorize] A possibly-zero udiv induction step is expanded above the minimum-iteration check",
+     "url": "https://github.com/llvm/llvm-project/issues/234046",
+     "date": "2026-10-21",
+     "status": "fixed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#234045",
+     "title": "[GlobalOpt] Constructor evaluation folds a load that straddles two struct members using only the first member",
+     "url": "https://github.com/llvm/llvm-project/issues/234045",
+     "date": "2026-10-21",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#234044",
+     "title": "[VectorCombine] foldSelectsFromBitcast makes a guarded out-of-range extractelement unconditional",
+     "url": "https://github.com/llvm/llvm-project/issues/234044",
+     "date": "2026-10-21",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#233912",
+     "title": "[Attributor] Privatizing a byval argument drops the padding bytes of the byval copy",
+     "url": "https://github.com/llvm/llvm-project/issues/233912",
+     "date": "2026-10-20",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#233696",
+     "title": "[InstCombine] Bitcast-of-shuffle fold shuffles the already shifted vector again for the next bitcast user",
+     "url": "https://github.com/llvm/llvm-project/issues/233696",
+     "date": "2026-10-20",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#233693",
+     "title": "[FastISel] `sdiv exact i64 %x, INT64_MIN` is selected as `sar %x, 63`",
+     "url": "https://github.com/llvm/llvm-project/issues/233693",
+     "date": "2026-10-20",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#233691",
+     "title": "[JumpTableToSwitch] Switches on the raw GEP index although a non-inbounds offset can wrap onto a table slot",
+     "url": "https://github.com/llvm/llvm-project/issues/233691",
+     "date": "2026-10-20",
+     "status": "fixed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#233689",
+     "title": "[SandboxVectorizer] A bundle of `udiv exact` and `udiv` is widened with the first lane's `exact` flag",
+     "url": "https://github.com/llvm/llvm-project/issues/233689",
+     "date": "2026-10-20",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#233686",
+     "title": "[DAGCombiner] `fmul C, (uitofp (trunc (shl 1, n)))` becomes an exponent add although the truncated value can be 0",
+     "url": "https://github.com/llvm/llvm-project/issues/233686",
+     "date": "2026-10-20",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#233452",
+     "title": "[InstCombine] Folding dependent IVs copies `nnan` onto the new first-iteration value",
+     "url": "https://github.com/llvm/llvm-project/issues/233452",
+     "date": "2026-10-19",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#233447",
+     "title": "[GlobalOpt] Heap-to-global promotion gives two live allocations from repeated calls the same storage",
+     "url": "https://github.com/llvm/llvm-project/issues/233447",
+     "date": "2026-10-19",
+     "status": "fixed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#233446",
+     "title": "[TailCallElim] A read-only call after the self-call is moved above it although the self-call writes the memory it reads",
+     "url": "https://github.com/llvm/llvm-project/issues/233446",
+     "date": "2026-10-19",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#233317",
+     "title": "[IndVarSimplify] Widening an IV expands its `udiv` step in the loop header, before the guard that protects it",
+     "url": "https://github.com/llvm/llvm-project/issues/233317",
+     "date": "2026-10-18",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#233316",
+     "title": "[Attributor] Load of a `half` store as `bfloat` is folded to the `fptrunc` of the stored value instead of its bits",
+     "url": "https://github.com/llvm/llvm-project/issues/233316",
+     "date": "2026-10-18",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#233233",
+     "title": "[ConstraintElim] `gep nuw` with a type size > 2^63 is decomposed with a negative scale, folding `icmp ule ptr %g, %p` to true",
+     "url": "https://github.com/llvm/llvm-project/issues/233233",
+     "date": "2026-10-18",
+     "status": "fixed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#233232",
+     "title": "[InstCombine] `ctlz(X) ^ (BW-1)` -> `cttz(X)` for power-of-two `X` is wrong when the bit width is not a power of two",
+     "url": "https://github.com/llvm/llvm-project/issues/233232",
+     "date": "2026-10-18",
+     "status": "fixed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#233094",
+     "title": "[InstCombine] Variable GEP index is replaced with 0 although the non-inbounds offset can wrap back into the object",
+     "url": "https://github.com/llvm/llvm-project/issues/233094",
+     "date": "2026-10-17",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#233093",
+     "title": "[EarlyCSE] Select CSE with inverse-predicate conditions keeps a `samesign` compare as the condition",
+     "url": "https://github.com/llvm/llvm-project/issues/233093",
+     "date": "2026-10-17",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#233092",
+     "title": "[InstCombine] `foldCmpLoadFromIndexedGlobal` misses wrapped offsets of a non-inbounds GEP with a non-power-of-two stride",
+     "url": "https://github.com/llvm/llvm-project/issues/233092",
+     "date": "2026-10-17",
+     "status": "fixed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#233091",
+     "title": "[GVN] Scalar PRE rewrites an operand to an `inbounds` GEP leader without dropping its flags",
+     "url": "https://github.com/llvm/llvm-project/issues/233091",
+     "date": "2026-10-17",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#233090",
+     "title": "[CodeGenPrepare] BypassSlowDivision branches on an unfrozen, possibly poison dividend",
+     "url": "https://github.com/llvm/llvm-project/issues/233090",
+     "date": "2026-10-17",
+     "status": "reported",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#232860",
+     "title": "[Attributor] Argument privatization gives every call-site field load the base pointer's alignment",
+     "url": "https://github.com/llvm/llvm-project/issues/232860",
+     "date": "2026-10-16",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#232859",
+     "title": "[SLSR] GEP stride-delta rewrite uses a wrapping variable delta through `sext`",
+     "url": "https://github.com/llvm/llvm-project/issues/232859",
+     "date": "2026-10-16",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#232858",
+     "title": "[NaryReassociate] `inbounds` is copied onto a GEP whose new base can be out of bounds",
+     "url": "https://github.com/llvm/llvm-project/issues/232858",
+     "date": "2026-10-16",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#232390",
+     "title": "[Scalarizer] `load-store` splits `<4 x i24>` at the 4-byte alloc-size stride instead of the packed 3-byte layout",
+     "url": "https://github.com/llvm/llvm-project/issues/232390",
+     "date": "2026-10-15",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#232387",
+     "title": "[Inline] Eliding the `byval` copy for a readonly callee makes the byval pointer equal to the caller's object",
+     "url": "https://github.com/llvm/llvm-project/issues/232387",
+     "date": "2026-10-15",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#232385",
+     "title": "[TailCallElim] `udiv` after a self-call is hoisted above it even when the recursion does not return",
+     "url": "https://github.com/llvm/llvm-project/issues/232385",
+     "date": "2026-10-15",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#232381",
+     "title": "[Float2Int] FP constant operands that do not fit in the chosen integer type are saturated, giving a wrong result",
+     "url": "https://github.com/llvm/llvm-project/issues/232381",
+     "date": "2026-10-15",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#232377",
+     "title": "[LoopBoundSplit] Pre-loop bound uses `smin` when the exit compare is signed but the split compare is unsigned",
+     "url": "https://github.com/llvm/llvm-project/issues/232377",
+     "date": "2026-10-15",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#232136",
+     "title": "[InstCombine] memset libcall with a `returned` argument becomes an invalid `llvm.memset` call",
+     "url": "https://github.com/llvm/llvm-project/issues/232136",
+     "date": "2026-10-14",
+     "status": "confirmed",
+     "kind": "crash"
+    },
+    {
+     "id": "#232135",
+     "title": "[LoopVectorize] Runtime-check expansion asserts on an outer loop without a preheader",
+     "url": "https://github.com/llvm/llvm-project/issues/232135",
+     "date": "2026-10-14",
+     "status": "fixed",
+     "kind": "crash"
+    },
+    {
+     "id": "#232134",
+     "title": "[VPlan] `(fcmp uno X, X) | (fcmp uno Y, Y)` fold creates an fcmp of a float and a double",
+     "url": "https://github.com/llvm/llvm-project/issues/232134",
+     "date": "2026-10-14",
+     "status": "fixed",
+     "kind": "crash"
+    },
+    {
+     "id": "#232050",
+     "title": "[nsan] The fcmp check branches on the unfrozen, possibly poison fcmp result",
+     "url": "https://github.com/llvm/llvm-project/issues/232050",
+     "date": "2026-10-14",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#232049",
+     "title": "[Attributor] `nonnull` of a non-inbounds GEP result is applied to the GEP's base pointer",
+     "url": "https://github.com/llvm/llvm-project/issues/232049",
+     "date": "2026-10-14",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#232048",
+     "title": "[GVN] Duplicate-PHI elimination merges PHIs that differ only in `nnan`",
+     "url": "https://github.com/llvm/llvm-project/issues/232048",
+     "date": "2026-10-14",
+     "status": "fixed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#232028",
+     "title": "[InstCombine] ptrmask-of-GEP fold keeps `inbounds` after masking the GEP index",
+     "url": "https://github.com/llvm/llvm-project/issues/232028",
+     "date": "2026-10-14",
+     "status": "reported",
+     "kind": "other"
+    },
+    {
+     "id": "#232014",
+     "title": "[ElimAvailExtern] `-avail-extern-to-local` redirects a function passed as a call argument to the local clone",
+     "url": "https://github.com/llvm/llvm-project/issues/232014",
+     "date": "2026-10-14",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#232013",
+     "title": "[CodeGenPrepare] `optimizeMulWithOverflow` branches on unfrozen `mul.with.overflow` operands",
+     "url": "https://github.com/llvm/llvm-project/issues/232013",
+     "date": "2026-10-14",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#232012",
+     "title": "[Attributor] Shrunk alloca is still passed as `dereferenceable(<original size>)`",
+     "url": "https://github.com/llvm/llvm-project/issues/232012",
+     "date": "2026-10-14",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#231774",
+     "title": "[InterleavedAccess] Segfault in `getMask` for a masked.load whose mask is a constant expression",
+     "url": "https://github.com/llvm/llvm-project/issues/231774",
+     "date": "2026-10-14",
+     "status": "reported",
+     "kind": "crash"
+    },
+    {
+     "id": "#231773",
+     "title": "[ARM][MVE] Assertion \"Unknown vector types\" in MVEGatherScatterLowering for a chain of scalar GEPs",
+     "url": "https://github.com/llvm/llvm-project/issues/231773",
+     "date": "2026-10-14",
+     "status": "fixed",
+     "kind": "crash"
+    },
+    {
+     "id": "#231772",
+     "title": "[InstCombine] Assertion \"Invalid cast\" when narrowing `fptrunc (frem (fpext bfloat), ...)` to `half`",
+     "url": "https://github.com/llvm/llvm-project/issues/231772",
+     "date": "2026-10-14",
+     "status": "confirmed",
+     "kind": "crash"
+    },
+    {
+     "id": "#231709",
+     "title": "[GlobalISel] Assertion \"Wrong flag\" in InlineAsmLowering for a tied `__int128` inline asm operand",
+     "url": "https://github.com/llvm/llvm-project/issues/231709",
+     "date": "2026-10-14",
+     "status": "fixed",
+     "kind": "crash"
+    },
+    {
+     "id": "#231708",
+     "title": "[CodeGenPrepare] Assertion `!Old.isMustTailCall()` when lowering a musttail `__strcat_chk` call",
+     "url": "https://github.com/llvm/llvm-project/issues/231708",
+     "date": "2026-10-14",
+     "status": "confirmed",
+     "kind": "crash"
+    },
+    {
+     "id": "#231707",
+     "title": "[X86] \"Cannot emit physreg copy instruction\" for a 32-bit inline asm output bound to rbp",
+     "url": "https://github.com/llvm/llvm-project/issues/231707",
+     "date": "2026-10-14",
+     "status": "confirmed",
+     "kind": "crash"
+    },
+    {
+     "id": "#231692",
+     "title": "[InterleavedAccess] `extractelement` index `i2 3` is read as -1 and matched to a poison shuffle lane",
+     "url": "https://github.com/llvm/llvm-project/issues/231692",
+     "date": "2026-10-13",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#231691",
+     "title": "[DSE] Shortening the start of a memset with a narrow length type wraps the new destination offset",
+     "url": "https://github.com/llvm/llvm-project/issues/231691",
+     "date": "2026-10-13",
+     "status": "fixed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#231510",
+     "title": "[SLP] A copyable `fmul` lane absorbed into a vector `fmuladd` inherits `nsz` from the other lanes",
+     "url": "https://github.com/llvm/llvm-project/issues/231510",
+     "date": "2026-10-13",
+     "status": "fixed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#231509",
+     "title": "[InstCombine] `Z - (-X / Y)` and `Z - (-X * Y)` folds copy `ninf` from the fsub onto the new fdiv/fmul",
+     "url": "https://github.com/llvm/llvm-project/issues/231509",
+     "date": "2026-10-13",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#231487",
+     "title": "[InstCombine] foldOpIntoPhi merges PHI users that differ only in fast-math flags (isIdenticalTo ignores FMF since #191190)",
+     "url": "https://github.com/llvm/llvm-project/issues/231487",
+     "date": "2026-10-13",
+     "status": "fixed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#231395",
+     "title": "[LoopUnroll] Post-unroll load CSE keeps `!nonnull` of the surviving load, so the replaced load's users see poison",
+     "url": "https://github.com/llvm/llvm-project/issues/231395",
+     "date": "2026-10-13",
+     "status": "fixed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#231387",
+     "title": "[LoopFlatten] gep+gep with different element sizes is flattened using only the second GEP's element type",
+     "url": "https://github.com/llvm/llvm-project/issues/231387",
+     "date": "2026-10-13",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#231386",
+     "title": "[ConstraintElim] Nested `nusw` GEP offsets are added without checking for signed overflow",
+     "url": "https://github.com/llvm/llvm-project/issues/231386",
+     "date": "2026-10-13",
+     "status": "fixed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#231385",
+     "title": "[SelectionDAG] memcmp/bcmp of 2^29+2 bytes is lowered to a 2-byte compare",
+     "url": "https://github.com/llvm/llvm-project/issues/231385",
+     "date": "2026-10-13",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#231384",
+     "title": "[ExpandIRInsts] `half` fast path lowers `llvm.fptoui.sat`/`llvm.fptosi.sat` as a plain `fptosi`",
+     "url": "https://github.com/llvm/llvm-project/issues/231384",
+     "date": "2026-10-13",
+     "status": "fixed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#230596",
+     "title": "[GVNHoist] Hoisted call keeps a `nonnull` return attribute that only one of the merged calls had",
+     "url": "https://github.com/llvm/llvm-project/issues/230596",
+     "date": "2026-10-09",
+     "status": "fixed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#230595",
+     "title": "[LoopIdiom] popcount idiom computes the trip count in the (possibly too narrow) counter type",
+     "url": "https://github.com/llvm/llvm-project/issues/230595",
+     "date": "2026-10-09",
+     "status": "fixed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#230594",
+     "title": "[FunctionSpecialization] One alloca passed for two pointer arguments is promoted to two distinct globals",
+     "url": "https://github.com/llvm/llvm-project/issues/230594",
+     "date": "2026-10-09",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#229652",
+     "title": "[LoopBoundSplit] Post-loop entry check uses `icmp ne` and re-enters the loop after the original loop has exited",
+     "url": "https://github.com/llvm/llvm-project/issues/229652",
+     "date": "2026-10-07",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#229651",
+     "title": "[InstCombine] fptrunc(fadd(fpext bfloat, fpext bfloat)) to half is narrowed although half cannot hold bfloat values",
+     "url": "https://github.com/llvm/llvm-project/issues/229651",
+     "date": "2026-10-07",
+     "status": "fixed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#229650",
+     "title": "[ExpandIRInsts] uitofp of a wide integer with the top bit set to fp128/x86_fp80 produces a negative result",
+     "url": "https://github.com/llvm/llvm-project/issues/229650",
+     "date": "2026-10-07",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#229646",
+     "title": "[DAGCombiner] Select of FP constants on a poison condition becomes an out-of-bounds constant-pool load",
+     "url": "https://github.com/llvm/llvm-project/issues/229646",
+     "date": "2026-10-07",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#229406",
+     "title": "[CodeGen] Assertion `isa<To>(Val) && \"cast<Ty>() argument of incompatible type!\"' failed in setUnsafeStackSize on a non-integer \"unsafe-stack-size\" annotation",
+     "url": "https://github.com/llvm/llvm-project/issues/229406",
+     "date": "2026-10-06",
+     "status": "fixed",
+     "kind": "crash"
+    },
+    {
+     "id": "#229405",
+     "title": "[nsan] Assertion `castIsValid(op, S, Ty) && \"Invalid cast!\"' failed on fptrunc from ppc_fp128",
+     "url": "https://github.com/llvm/llvm-project/issues/229405",
+     "date": "2026-10-06",
+     "status": "confirmed",
+     "kind": "crash"
+    },
+    {
+     "id": "#229404",
+     "title": "[RS4GC] Assertion `PointerToBase.count(Derived)' failed on an element-wise atomic memcpy with a non-GC pointer operand",
+     "url": "https://github.com/llvm/llvm-project/issues/229404",
+     "date": "2026-10-06",
+     "status": "confirmed",
+     "kind": "crash"
+    },
+    {
+     "id": "#229403",
+     "title": "[LSROA] Assertion `isa<To>(Val) && \"cast<Ty>() argument of incompatible type!\"' failed on llvm.structured.gep with a dynamic array index",
+     "url": "https://github.com/llvm/llvm-project/issues/229403",
+     "date": "2026-10-06",
+     "status": "confirmed",
+     "kind": "crash"
+    },
+    {
+     "id": "#229399",
+     "title": "[SafeStack] Assertion `castIsValid(op, S, Ty) && \"Invalid cast!\"' failed on a byval argument in a non-default address space",
+     "url": "https://github.com/llvm/llvm-project/issues/229399",
+     "date": "2026-10-06",
+     "status": "confirmed",
+     "kind": "crash"
+    },
+    {
+     "id": "#228557",
+     "title": "[InstCombine] wrong ninf propagation",
+     "url": "https://github.com/llvm/llvm-project/issues/228557",
+     "date": "2026-10-02",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#228521",
+     "title": "[InstCombine] wrong copies of  `ninf` onto the folded new `fdiv`",
+     "url": "https://github.com/llvm/llvm-project/issues/228521",
+     "date": "2026-10-02",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#228324",
+     "title": "[Scalarizer] crashes on out-of-range insertelement index in vector PHI",
+     "url": "https://github.com/llvm/llvm-project/issues/228324",
+     "date": "2026-10-02",
+     "status": "confirmed",
+     "kind": "crash"
+    },
+    {
+     "id": "#227868",
+     "title": "[SLSR] GEP `inbounds` survives StrideDelta reduction onto an OOB-capable basis cause target more poisonous",
+     "url": "https://github.com/llvm/llvm-project/issues/227868",
+     "date": "2026-09-30",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#227866",
+     "title": "[VPlan] LoopVectorize: widened integer induction reuses the scalar recurrence's `nsw` on the reconstructed `mul`/`add`",
+     "url": "https://github.com/llvm/llvm-project/issues/227866",
+     "date": "2026-09-30",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#227862",
+     "title": "[InstCombine] log2-ceil fold is invalid for non-power-of-two integer widths",
+     "url": "https://github.com/llvm/llvm-project/issues/227862",
+     "date": "2026-09-30",
+     "status": "fixed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#226941",
+     "title": "[Instrumentor] Assertion `getSignificantBits() <= 64 && \"Too many bits for int64_t\"' failed.",
+     "url": "https://github.com/llvm/llvm-project/issues/226941",
+     "date": "2026-09-28",
+     "status": "fixed",
+     "kind": "crash"
+    },
+    {
+     "id": "#226925",
+     "title": "[SelectionDAG][VE] vp.strided.* fail to lower: Assertion `N1.getValueType() == N2.getValueType() && N1.getValueType() == VT && \"Binary operator types must match!\"' failed",
+     "url": "https://github.com/llvm/llvm-project/issues/226925",
+     "date": "2026-09-28",
+     "status": "confirmed",
+     "kind": "crash"
+    },
+    {
+     "id": "#226917",
+     "title": "Abort failure on MachineOutliner::createOutlinedFunction",
+     "url": "https://github.com/llvm/llvm-project/issues/226917",
+     "date": "2026-09-28",
+     "status": "confirmed",
+     "kind": "crash"
+    },
+    {
+     "id": "#226842",
+     "title": "[VectorCombine] or disjoint is scalarized across trunc while preserving the disjoint flag",
+     "url": "https://github.com/llvm/llvm-project/issues/226842",
+     "date": "2026-09-27",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#226417",
+     "title": "[SelectOptimize] `not`/xor mis-picked as BinOp auxiliary  cause \"Unexpected opcode\" assert on `getTrueOrFalseValue`",
+     "url": "https://github.com/llvm/llvm-project/issues/226417",
+     "date": "2026-09-25",
+     "status": "fixed",
+     "kind": "crash"
+    },
+    {
+     "id": "#226408",
+     "title": "Windows secure hot-patching (`--ms-secure-hotpatch-functions-list) assertion failed with constant cast",
+     "url": "https://github.com/llvm/llvm-project/issues/226408",
+     "date": "2026-09-25",
+     "status": "confirmed",
+     "kind": "crash"
+    },
+    {
+     "id": "#226004",
+     "title": "[AllocToken] Assertion `New->getType() == getType() && \"replaceAllUses of value with new value of different type!\"' failed.",
+     "url": "https://github.com/llvm/llvm-project/issues/226004",
+     "date": "2026-09-24",
+     "status": "confirmed",
+     "kind": "crash"
+    },
+    {
+     "id": "#226002",
+     "title": "[X86] LLVM ERROR: Do not know how to widen the result of this operator! for `AtomicLoadAdd`",
+     "url": "https://github.com/llvm/llvm-project/issues/226002",
+     "date": "2026-09-24",
+     "status": "fixed",
+     "kind": "crash"
+    },
+    {
+     "id": "#226000",
+     "title": "[X86] LLVM ERROR: Cannot select vector_deinterleave",
+     "url": "https://github.com/llvm/llvm-project/issues/226000",
+     "date": "2026-09-24",
+     "status": "fixed",
+     "kind": "crash"
+    },
+    {
+     "id": "#225293",
+     "title": "[Scalarizer] Assertion `isValidOperands(Vec, Elt, Index) && \"Invalid insertelement instruction operands!\"' failed.",
+     "url": "https://github.com/llvm/llvm-project/issues/225293",
+     "date": "2026-09-22",
+     "status": "confirmed",
+     "kind": "crash"
+    },
+    {
+     "id": "#225289",
+     "title": "[FunctionAttrs] Assertion `(Lower != Upper || (Lower.isMaxValue() || Lower.isMinValue())) && \"Lower == Upper, but they aren't min or max value!\"' failed.",
+     "url": "https://github.com/llvm/llvm-project/issues/225289",
+     "date": "2026-09-22",
+     "status": "fixed",
+     "kind": "crash"
+    },
+    {
+     "id": "#225287",
+     "title": "SPIRV `ignoreFunction` null-callee deref on indirect variadic call leads crash",
+     "url": "https://github.com/llvm/llvm-project/issues/225287",
+     "date": "2026-09-22",
+     "status": "confirmed",
+     "kind": "crash"
+    },
+    {
+     "id": "#225280",
+     "title": "[SLPVectorizer] Assertion failure on `BoUpSLP::canVersionForRuntimeChecks()`",
+     "url": "https://github.com/llvm/llvm-project/issues/225280",
+     "date": "2026-09-22",
+     "status": "fixed",
+     "kind": "crash"
+    },
+    {
+     "id": "#225279",
+     "title": "[SLPVectorizer] Assertion failure on `vectorizeHorReduction`",
+     "url": "https://github.com/llvm/llvm-project/issues/225279",
+     "date": "2026-09-22",
+     "status": "fixed",
+     "kind": "crash"
+    },
+    {
+     "id": "#225272",
+     "title": "[VectorCombine] Assertion failure on `shrinkType`",
+     "url": "https://github.com/llvm/llvm-project/issues/225272",
+     "date": "2026-09-22",
+     "status": "fixed",
+     "kind": "crash"
+    },
+    {
+     "id": "#222427",
+     "title": "[CodeGenPrepare] hit unreachable on scalable non-splat constant promotion",
+     "url": "https://github.com/llvm/llvm-project/issues/222427",
+     "date": "2026-09-09",
+     "status": "confirmed",
+     "kind": "crash"
+    },
+    {
+     "id": "#222309",
+     "title": "[CodeGenPrepare] Moving `freeze` through `icmp samesign` can introduce poison",
+     "url": "https://github.com/llvm/llvm-project/issues/222309",
+     "date": "2026-09-09",
+     "status": "fixed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#222092",
+     "title": "[InstCombine] alive reported incorrect transformation on `--debug-counter=instcombine-visit=2`",
+     "url": "https://github.com/llvm/llvm-project/issues/222092",
+     "date": "2026-09-08",
+     "status": "fixed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#221257",
+     "title": "[AggressiveInstCombine] testcase in the pass is not optimized as expected with -O3 once",
+     "url": "https://github.com/llvm/llvm-project/issues/221257",
+     "date": "2026-09-04",
+     "status": "fixed",
+     "kind": "other"
+    },
+    {
+     "id": "#220807",
+     "title": "[GlobalISel] unreachable hit on an 80-bit ANY_SCALAR (x86_fp80) at `getFltSemanticForLLT`",
+     "url": "https://github.com/llvm/llvm-project/issues/220807",
+     "date": "2026-09-03",
+     "status": "confirmed",
+     "kind": "crash"
+    },
+    {
+     "id": "#220802",
+     "title": "[GlobalISel] legalizer aborts on a plain vector ctpop",
+     "url": "https://github.com/llvm/llvm-project/issues/220802",
+     "date": "2026-09-03",
+     "status": "fixed",
+     "kind": "crash"
+    },
+    {
+     "id": "#219695",
+     "title": "[SelectionDAG][X86] Crash scalarizing `llvm.ldexp` with a legal `<1 x i1>` exponent under AVX-512",
+     "url": "https://github.com/llvm/llvm-project/issues/219695",
+     "date": "2026-08-29",
+     "status": "fixed",
+     "kind": "crash"
+    },
+    {
+     "id": "#219664",
+     "title": "FunctionComparator ignores GEP inbounds/nowrap flags and leads the miscompile",
+     "url": "https://github.com/llvm/llvm-project/issues/219664",
+     "date": "2026-08-29",
+     "status": "fixed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#219371",
+     "title": "[LoopVectorize] speculates a poison-capable SCEV udiv across a loop bypass result a miscompilation",
+     "url": "https://github.com/llvm/llvm-project/issues/219371",
+     "date": "2026-08-28",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#218570",
+     "title": "[CodeGenPrepare] vector promotion makes `sdiv` overflow in an unobserved lane",
+     "url": "https://github.com/llvm/llvm-project/issues/218570",
+     "date": "2026-08-25",
+     "status": "fixed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#218569",
+     "title": "[ConstraintEliminationPass] miscompile - Value mismatch on alive2",
+     "url": "https://github.com/llvm/llvm-project/issues/218569",
+     "date": "2026-08-25",
+     "status": "fixed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#210890",
+     "title": "[AggressiveInstCombine] Assertion failure in cttz transform",
+     "url": "https://github.com/llvm/llvm-project/issues/210890",
+     "date": "2026-07-21",
+     "status": "fixed",
+     "kind": "crash"
+    },
+    {
+     "id": "#210177",
+     "title": "[SLPvectorizer] operand order swapping miscompilation",
+     "url": "https://github.com/llvm/llvm-project/issues/210177",
+     "date": "2026-07-16",
+     "status": "fixed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#210093",
+     "title": "[SLPvectorizer] Miscompilation on shl to mul nsw",
+     "url": "https://github.com/llvm/llvm-project/issues/210093",
+     "date": "2026-07-16",
+     "status": "fixed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#57735",
+     "title": "LLVM ERROR: Cannot select: intrinsic %llvm.ptrauth.auth",
+     "url": "https://github.com/llvm/llvm-project/issues/57735",
+     "date": "2022-09-14",
+     "status": "fixed",
+     "kind": "crash"
+    }
+   ]
+  },
+  {
+   "key": "gcc",
+   "name": "GCC",
+   "tracker": "https://gcc.gnu.org/bugzilla/buglist.cgi?bug_status=__all__&emailreporter1=1&emailtype1=substring&email1=kyuwoncho18",
+   "bugs": [
+    {
+     "id": "PR129415",
+     "title": "[14/15/16/17 Regression] wrong code at -O1 and above: snprintf \"%#.0e\" return value ignores a multibyte decimal point",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=129415",
+     "date": "2026-12-09",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR129414",
+     "title": "x86-64: wrong code with -favoid-store-forwarding: a __seg_gs load picks up a byte stored through __seg_fs at the same offset",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=129414",
+     "date": "2026-12-09",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR129413",
+     "title": "wrong code at -O0 and above for a / (2u << n) when n is an unsigned _BitInt shift count",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=129413",
+     "date": "2026-12-09",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR129412",
+     "title": "wrong code at -O1 and above: __builtin_parityg of a rotated signed __int128 converted to unsigned _BitInt(129)",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=129412",
+     "date": "2026-12-09",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR129411",
+     "title": "[16/17 Regression] wrong code at -O3 with --param ipa-cp-eval-threshold=1: virtual call through a this-adjusting thunk becomes ud2",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=129411",
+     "date": "2026-12-09",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR129402",
+     "title": "[14/15/16/17 Regression] wrong code at -O1 and above with -ftrapv: defined int arithmetic aborts",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=129402",
+     "date": "2026-12-08",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR129401",
+     "title": "__transaction_cancel does not roll back a struct assignment from an indirect transaction_safe call",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=129401",
+     "date": "2026-12-08",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR129400",
+     "title": "wrong code with -fgnu-tm at -O1 and above: __transaction_cancel leaves three bytes of a cancelled word store",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=129400",
+     "date": "2026-12-08",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR129398",
+     "title": "[14/15/16/17 Regression] wrong code at -O2: tail recursion reuses a by-value struct parameter whose address is still live",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=129398",
+     "date": "2026-12-08",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR129346",
+     "title": "wrong code at -O2: snprintf \"%a\" return value range ignores a multibyte decimal point",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=129346",
+     "date": "2026-12-06",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR129345",
+     "title": "wrong code at -O3 -march=znver4: (int) cast in a vectorized loop raises FE_INVALID for lanes past the trip count",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=129345",
+     "date": "2026-12-06",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR129312",
+     "title": "wrong code at -O2: FRE and DOM removes a trapping redundant store with -fno-delete-dead-exceptions",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=129312",
+     "date": "2026-12-04",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR129311",
+     "title": "[14/15/16/17 Regression] wrong code at -O2: predictive commoning reassociates floating-point operations with -fno-associative-math",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=129311",
+     "date": "2026-12-04",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR129310",
+     "title": "wrong code at -O3 with -ftrapv: a defined integer reduction aborts",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=129310",
+     "date": "2026-12-04",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR129309",
+     "title": "wrong code at -O2 with -mavx2 -fopenmp-simd: a target(\"no-avx\") declare simd call corrupts 1023 elements",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=129309",
+     "date": "2026-12-04",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR129308",
+     "title": "wrong code at -O0: SHR minint fails an assertion instead of producing zero",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=129308",
+     "date": "2026-12-04",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR129251",
+     "title": "wrong code at -O2: copying from __seg_fs to __seg_gs leaves the destination unchanged for nullptr",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=129251",
+     "date": "2026-12-02",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR129250",
+     "title": "[14/15/16/17 Regression] wrong code at -O2: __builtin_toupper(224) is assumed not to return 192 in an ISO-8859-1 locale since r12-2517",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=129250",
+     "date": "2026-12-02",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR129249",
+     "title": "__builtin_clear_padding changes a reverse-storage-order bit-field value",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=129249",
+     "date": "2026-12-02",
+     "status": "fixed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR129248",
+     "title": "[16/17 Regression] wrong code at -O3 with -msse4.2: a signed vector element with value -56 is printed as 200",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=129248",
+     "date": "2026-12-02",
+     "status": "fixed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR129247",
+     "title": "access attribute with the size-index with an integer type over than size_t",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=129247",
+     "date": "2026-12-02",
+     "status": "confirmed",
+     "kind": "other"
+    },
+    {
+     "id": "PR128315",
+     "title": "wrong code at -O1 and above with -frounding-math: sin and cos of +Inf after feclearexcept leave FE_INVALID clear",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=128315",
+     "date": "2026-10-30",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR128314",
+     "title": "wrong code at -O1 and above: an overflowing __builtin___memcpy_chk into an unused local array is removed instead of aborting",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=128314",
+     "date": "2026-10-30",
+     "status": "reported",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR128313",
+     "title": "-fsignaling-nans: x != 1.0 with a signaling NaN x is folded at -O1 and above, so FE_INVALID is not raised",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=128313",
+     "date": "2026-10-30",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR128309",
+     "title": "wrong code with -fopenacc: a parallel loop over an unsigned range above INT_MAX runs no iteration",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=128309",
+     "date": "2026-10-29",
+     "status": "reported",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR128308",
+     "title": "wrong code with -fopenmp: schedule(static, chunk) with a chunk above INT_MAX on an int loop crashes",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=128308",
+     "date": "2026-10-29",
+     "status": "reported",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR128307",
+     "title": "wrong code with -fopenmp: omp for schedule(simd:static, 1) runs only the first iteration of each chunk",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=128307",
+     "date": "2026-10-29",
+     "status": "reported",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR128269",
+     "title": "[14/15/16 Regression] wrong code at -O1 and above: snprintf \"%lc\" with a wint_t in [0, 200] is assumed not to return a negative value",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=128269",
+     "date": "2026-10-28",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR128268",
+     "title": "wrong code at -O1 and above: a struct copy stores a nested scalar_storage_order(\"big-endian\") member in native byte order",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=128268",
+     "date": "2026-10-28",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR128267",
+     "title": "[15/16 Regression] wrong code at -O2 with -march=x86-64-v4: a signed char shift induction is 64 again instead of 0 after 256 iterations",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=128267",
+     "date": "2026-10-28",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR128266",
+     "title": "[17 Regression] wrong code at -O1 and above: an unused atomic_load_explicit from a volatile _Atomic object is removed since r17-75",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=128266",
+     "date": "2026-10-28",
+     "status": "reported",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR128265",
+     "title": "[16/17 Regression] wrong code at -O1 and above: a conditionally read bool union member is loaded while the union holds another member",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=128265",
+     "date": "2026-10-28",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR128192",
+     "title": "wrong code with --param=openacc-kernels=decompose when an OpenACC kernels region contains try/catch",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=128192",
+     "date": "2026-10-26",
+     "status": "reported",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR128151",
+     "title": "SIGILL at -O0 -fgnu-tm after cancelling a transaction that modifies a local struct",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=128151",
+     "date": "2026-10-25",
+     "status": "reported",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR128150",
+     "title": "__transaction_cancel does not roll back a struct assignment from a const call at -O1 and above",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=128150",
+     "date": "2026-10-25",
+     "status": "reported",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR128149",
+     "title": "wrong code with -fopenmp at -O1 and above: a 100-iteration loop with schedule(simd:dynamic, LONG_MAX) does not terminate",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=128149",
+     "date": "2026-10-25",
+     "status": "reported",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR128148",
+     "title": "wrong code at -O2 with -fnon-call-exceptions: store to a global moved after a load that throws",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=128148",
+     "date": "2026-10-25",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR128147",
+     "title": "[14/15/16 Regression] wrong code at -O1 and above with -fnon-call-exceptions -fno-delete-dead-exceptions: trapping load skipped",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=128147",
+     "date": "2026-10-25",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR128136",
+     "title": "x86-64: wrong code at -O1 and above: a __seg_gs load returns the value just stored through __seg_fs at the same offset",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=128136",
+     "date": "2026-10-24",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR128135",
+     "title": "wrong code at -O0 and above: pow (1e-310, -1.0) overflows but errno is not set to ERANGE",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=128135",
+     "date": "2026-10-24",
+     "status": "fixed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR128134",
+     "title": "wrong code with #pragma omp tile over an int loop that ends near INT_MAX",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=128134",
+     "date": "2026-10-24",
+     "status": "reported",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR128133",
+     "title": "wrong code at -O2 and -O3 converting an unsigned _BitInt(17) array to unsigned int",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=128133",
+     "date": "2026-10-24",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR128132",
+     "title": "[16 Regression] wrong code at -O2 and -O3 summing linear and multiplicative induction variables",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=128132",
+     "date": "2026-10-24",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR128077",
+     "title": "wrong code at -O2/-O3 when default-ISA code calls a static target(\"avx2\") function through vector pointers",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=128077",
+     "date": "2026-10-21",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR128076",
+     "title": "[14/15/16/17 Regression] wrong code at -O2 and -O3 for a tail-recursive function whose signed additions do not overflow",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=128076",
+     "date": "2026-10-21",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR128075",
+     "title": "[14/15/16/17 regression] wrong code at -O1 and above when a nested function returns the address of a local of its containing function",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=128075",
+     "date": "2026-10-21",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR128074",
+     "title": "[16/17 Regression] wrong code at -O3 for a self-recursive call that passes a struct to a const struct parameter",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=128074",
+     "date": "2026-10-21",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR128073",
+     "title": "wrong code with -fopenmp-simd for omp simd collapse(2) with an unsigned char outer loop and a non-constant inner step",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=128073",
+     "date": "2026-10-21",
+     "status": "reported",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR128055",
+     "title": "wrong code at -O1 and above: store is deleted although it is read back through an __attribute__((alias)) of the variable",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=128055",
+     "date": "2026-10-21",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR128054",
+     "title": "[14/15 Regression] wrong code at -O2 and above: program traps on a valid path before a call that exits",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=128054",
+     "date": "2026-10-21",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR128053",
+     "title": "[14/15/16/17 Regression] wrong code at -O2 and -O3 for a vectorized read of an unsigned bit-field that contains the sign bit of a union's int member",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=128053",
+     "date": "2026-10-21",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR128052",
+     "title": "wrong code at -O1 and above for a _BitInt(510) bit-field read after a constant store to a union member",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=128052",
+     "date": "2026-10-21",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR128051",
+     "title": "[15 Regression] wrong code at -O1 and above for ((long)(x & -4) & 0xFFFFFFFF00000000) == 0 && (x & 1) == 1",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=128051",
+     "date": "2026-10-21",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR128009",
+     "title": "[14/15/16/17 Regression] wrong code at -O3 for a union of long double and unsigned __int128 read through a pointer",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=128009",
+     "date": "2026-10-19",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR128008",
+     "title": "[14/15 Regression] wrong code at -O2: store through a restrict member pointing to its own struct type is deleted",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=128008",
+     "date": "2026-10-19",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR128007",
+     "title": "wrong code with -frounding-math -ffinite-math-only: x - x is folded to +0.0 under FE_DOWNWARD",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=128007",
+     "date": "2026-10-19",
+     "status": "fixed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR128006",
+     "title": "[14/15/16 Regression] wrong code at -O1 and above with -ffast-math for (x * y) * pow (x, 2.5) + z * x",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=128006",
+     "date": "2026-10-19",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR128005",
+     "title": "wrong code at -O2 and -O3 for a dot-product loop over _BitInt(3) arrays",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=128005",
+     "date": "2026-10-19",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR128004",
+     "title": "wrong code with -frounding-math: 1.0 + -1.0 is folded to +0.0 under FE_DOWNWARD",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=128004",
+     "date": "2026-10-19",
+     "status": "fixed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR128003",
+     "title": "wrong code with -fwrapv for a switch on _BitInt(128) lowered to a jump table",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=128003",
+     "date": "2026-10-19",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR128002",
+     "title": "[14/15/16/17 Regression] wrong code with -O0 -fsanitize=address for an address-taken parameter used in a nested function",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=128002",
+     "date": "2026-10-19",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR127984",
+     "title": "[15/16 Regression] wrong code at -O2 and -O3 for a bit-reflected CRC loop of 24 iterations since r15-5850",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=127984",
+     "date": "2026-10-18",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR127983",
+     "title": "[17 Regression] wrong code at -O1 and above with -mavx2 for vector broadcasts of a scalar before and after its increment since r17-2354",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=127983",
+     "date": "2026-10-18",
+     "status": "fixed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR127970",
+     "title": "[14/15/16/17 Regression] wrong code at -O1 and above: _Decimal64 (x == C) ? C : x returns x, changing the quantum exponent",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=127970",
+     "date": "2026-10-17",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR127969",
+     "title": "[14/15/16/17 Regression] wrong code with -fno-signed-zeros: _Decimal64 (x == C) ? x : C folded to C, changing the quantum",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=127969",
+     "date": "2026-10-17",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR127968",
+     "title": "[16/17 Regression] wrong code at -O1, -O2 and -Os with partially overlapping memcpy in a loop since r16-5526",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=127968",
+     "date": "2026-10-17",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR127967",
+     "title": "Wrong code at -O2 with bit-field of a struct passed by value (ipa-cp)",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=127967",
+     "date": "2026-10-17",
+     "status": "fixed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR127966",
+     "title": "[15 Regression] wrong code at -O1 and above with a loop over string literal bytes >= 0x80 since r15-6990",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=127966",
+     "date": "2026-10-17",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR127965",
+     "title": "[14/15/16 Regression] wrong code with __atomic_fetch_or since r13-3760",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=127965",
+     "date": "2026-10-17",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR127964",
+     "title": "[15/16/17 Regression] Wrong code at -O2 with infinite recursive jump and hang",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=127964",
+     "date": "2026-10-17",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR127926",
+     "title": "memcpy optimization ignores scalar_storage_order of a constant initializer",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=127926",
+     "date": "2026-10-16",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR127925",
+     "title": "memcmp folding ignores scalar_storage_order of a constant initializer",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=127925",
+     "date": "2026-10-16",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR127924",
+     "title": "[16 Regression] Fully masked loop calls inbranch simdlen(32) SIMD clone on inactive lanes (SIGFPE)",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=127924",
+     "date": "2026-10-16",
+     "status": "fixed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR127923",
+     "title": "x86 -mavx: if-converted `a < b ? c : d` loses FE_INVALID on a quiet NaN (LT reversed to quiet UNGE, emitted as vcmpnlt_uqsd)",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=127923",
+     "date": "2026-10-16",
+     "status": "reported",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR127922",
+     "title": "Wrong code with -flto: unsigned _BitInt(N) store does not alias _BitInt(N) load",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=127922",
+     "date": "2026-10-16",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR127921",
+     "title": "Signed large _BitInt rotate is lowered with an arithmetic right shift",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=127921",
+     "date": "2026-10-16",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR127877",
+     "title": "[14/15 Regression] Wrong code with -O2 -march=x86-64-v3: nonlinear shift induction gives 0 instead of -1 since r13-2503-gc13223b790bbc5e4",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=127877",
+     "date": "2026-10-13",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR127876",
+     "title": "[14/15 Regression] Wrong code at -O3: conditional reduction to -0.0 returns +0.0 (CONST_COND_REDUCTION uses MAX_EXPR)",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=127876",
+     "date": "2026-10-13",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR127874",
+     "title": "[15/16/17 Regression] ICE: in single_succ_edge, at basic-block.h:327 with noreturn memset removed by DSE as redundant store since r15-5336",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=127874",
+     "date": "2026-10-13",
+     "status": "confirmed",
+     "kind": "crash"
+    },
+    {
+     "id": "PR127650",
+     "title": "`va_arg` of an over-aligned emits `movdqa` from an 8-mod-16 address and cause SIGSEGV",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=127650",
+     "date": "2026-09-28",
+     "status": "fixed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR127649",
+     "title": "wrong code at -O{2,3} loses FE_INVALID on a quiet NaN vectorization",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=127649",
+     "date": "2026-09-28",
+     "status": "fixed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR127648",
+     "title": "wrong code at -O{1,2,3} with AVX-512 min/max under `-ffinite-math-only`",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=127648",
+     "date": "2026-09-28",
+     "status": "fixed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR127601",
+     "title": "[16 Regression] vectorizer introduces reads outside a page boundary; load gather",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=127601",
+     "date": "2026-09-24",
+     "status": "fixed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR127600",
+     "title": "[14/15 Regression] wrong code at -O{2,3} since r13-2503",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=127600",
+     "date": "2026-09-24",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR127500",
+     "title": "[14/15/16/17 Regression] ICE: in change_address_1, at emit-rtl.cc:2316",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=127500",
+     "date": "2026-09-19",
+     "status": "fixed",
+     "kind": "crash"
+    },
+    {
+     "id": "PR127499",
+     "title": "ICE: in ix86_erase_embedded_rounding, at config/i386/i386-expand.cc:13701 with -ftree-ter",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=127499",
+     "date": "2026-09-19",
+     "status": "reported",
+     "kind": "crash"
+    },
+    {
+     "id": "PR127498",
+     "title": "[16/17 Regression] ICE: in expand_shift_1, at expmed.cc:2713 since r16-3364",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=127498",
+     "date": "2026-09-19",
+     "status": "fixed",
+     "kind": "crash"
+    },
+    {
+     "id": "PR127492",
+     "title": "wrong code with __atomic_add_fetch",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=127492",
+     "date": "2026-09-19",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR127436",
+     "title": "ICE: Segmentation fault on store_expr",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=127436",
+     "date": "2026-09-16",
+     "status": "confirmed",
+     "kind": "crash"
+    },
+    {
+     "id": "PR127401",
+     "title": "[14/15/16/17 Regression] wrong code at -O2/-O3/-Os/-Oz since r14-1597",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=127401",
+     "date": "2026-09-15",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR127358",
+     "title": "[14/15/16 Regression] Two-value select fold introduces signed-overflow UB since r14-2299",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=127358",
+     "date": "2026-09-12",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR127357",
+     "title": "[15/16/17 Regression] signed_integer_sat_add single-AND recognizer over-fires and cause miscompile",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=127357",
+     "date": "2026-09-12",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "PR127335",
+     "title": "[15/16/17 Regression] GCC CRC-loop recognizer: ICE (`tree_to_uhwi`) on a > 2^64 polynomial constant",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=127335",
+     "date": "2026-09-11",
+     "status": "confirmed",
+     "kind": "crash"
+    },
+    {
+     "id": "PR126976",
+     "title": "[16/17 Regression] forwprop introduce the result divergence with vectors and mixed signed and unsigned casts",
+     "url": "https://gcc.gnu.org/bugzilla/show_bug.cgi?id=126976",
+     "date": "2026-08-21",
+     "status": "confirmed",
+     "kind": "wrong-code"
+    }
+   ]
+  },
+  {
+   "key": "swift",
+   "name": "Swift",
+   "tracker": "https://github.com/swiftlang/swift/issues?q=is%3Aissue+author%3AChoKyuWon",
+   "bugs": [
+    {
+     "id": "#93366",
+     "title": "DiagnoseStaticExclusivity: findClosureStoredIntoBlock asserts \"Couldn't find single store of function into block storage\"",
+     "url": "https://github.com/swiftlang/swift/issues/93366",
+     "date": "2026-10-16",
+     "status": "reported",
+     "kind": "crash"
+    },
+    {
+     "id": "#93365",
+     "title": "SILInliner drops the destroy of an `@in_cxx` argument when the apply is not a deinit barrier (\"memory is initialized, but shouldn't be\" after EarlyPerfInliner)",
+     "url": "https://github.com/swiftlang/swift/issues/93365",
+     "date": "2026-10-16",
+     "status": "fixed",
+     "kind": "crash"
+    },
+    {
+     "id": "#93241",
+     "title": "[SILOptimizer] SemanticARCOpts removes the copy of a borrow accessor result whose `self` is an address, causing a use-after-free at -O",
+     "url": "https://github.com/swiftlang/swift/issues/93241",
+     "date": "2026-10-13",
+     "status": "fixed",
+     "kind": "other"
+    },
+    {
+     "id": "#93240",
+     "title": "[SILOptimizer] CopyPropagation releases a failable init's `self` before a `~Copyable` local's deinit; the deinit's unowned read traps at -O",
+     "url": "https://github.com/swiftlang/swift/issues/93240",
+     "date": "2026-10-13",
+     "status": "reported",
+     "kind": "other"
+    },
+    {
+     "id": "#93239",
+     "title": "Use-after-free: `consume` of a generic `let` on one branch destroys it before its use on the other branch (ConsumeOperatorCopyableAddressesChecker)",
+     "url": "https://github.com/swiftlang/swift/issues/93239",
+     "date": "2026-10-13",
+     "status": "reported",
+     "kind": "other"
+    },
+    {
+     "id": "#93238",
+     "title": "BoundsCheckOpts removes a required RawSpan/MutableRawSpan bounds check at -O: check_range and check_range_offset share one redundancy key",
+     "url": "https://github.com/swiftlang/swift/issues/93238",
+     "date": "2026-10-13",
+     "status": "fixed",
+     "kind": "other"
+    },
+    {
+     "id": "#93237",
+     "title": "LoadableByAddress emits an ABI-changing convert_function for a retyped apply argument (\"convert_function cannot change function ABI\")",
+     "url": "https://github.com/swiftlang/swift/issues/93237",
+     "date": "2026-10-13",
+     "status": "reported",
+     "kind": "crash"
+    },
+    {
+     "id": "#93236",
+     "title": "[AutoDiff] Differentiation crashes in curry-thunk promotion when the callee is not a curry thunk",
+     "url": "https://github.com/swiftlang/swift/issues/93236",
+     "date": "2026-10-13",
+     "status": "reported",
+     "kind": "crash"
+    },
+    {
+     "id": "#93235",
+     "title": "OwnershipModelEliminator hits llvm_unreachable on `mark_unresolved_non_copyable_value` (\"Found unhandled forwarding inst\")",
+     "url": "https://github.com/swiftlang/swift/issues/93235",
+     "date": "2026-10-13",
+     "status": "reported",
+     "kind": "crash"
+    },
+    {
+     "id": "#92982",
+     "title": "[SILOptimizer] ExistentialSpecializer passes an owned opened existential to a callee with a @guaranteed result",
+     "url": "https://github.com/swiftlang/swift/issues/92982",
+     "date": "2026-10-06",
+     "status": "fixed",
+     "kind": "other"
+    }
+   ]
+  },
+  {
+   "key": "rustc",
+   "name": "rustc",
+   "tracker": "https://github.com/rust-lang/rust/issues?q=is%3Aissue+author%3AChoKyuWon",
+   "bugs": [
+    {
+     "id": "#164433",
+     "title": "`async_drop`: async-dropping a coroutine with no async drops of its own leaks its captures and locals",
+     "url": "https://github.com/rust-lang/rust/issues/164433",
+     "date": "2026-10-16",
+     "status": "fixed",
+     "kind": "other"
+    },
+    {
+     "id": "#164083",
+     "title": "internal error: entered unreachable code: FieldsShape::offset: `Primitive`s have no fields",
+     "url": "https://github.com/rust-lang/rust/issues/164083",
+     "date": "2026-10-10",
+     "status": "reported",
+     "kind": "crash"
+    },
+    {
+     "id": "#159591",
+     "title": "Optimization introduces a pointer dereference on unreachable path",
+     "url": "https://github.com/rust-lang/rust/issues/159591",
+     "date": "2026-07-20",
+     "status": "fixed",
+     "kind": "wrong-code"
+    },
+    {
+     "id": "#129169",
+     "title": "ICE when compile the `anyhow` with CFI on nightly",
+     "url": "https://github.com/rust-lang/rust/issues/129169",
+     "date": "2024-08-16",
+     "status": "fixed",
+     "kind": "crash"
+    }
+   ]
+  },
+  {
+   "key": "linux",
+   "name": "Linux kernel",
+   "tracker": null,
+   "bugs": [
+    {
+     "id": "CVE-2026-143493",
+     "title": "tracing: tracing_buffers_ioctl() calls ring_buffer_map_get_reader() without trace_access_lock()",
+     "url": "https://lore.kernel.org/all/179485165154.2547186.6129837870360499372@gmail.com/",
+     "date": "2026-11-17",
+     "status": "fixed",
+     "kind": "other"
+    }
+   ]
+  },
+  {
+   "key": "others",
+   "name": "Rust crates and others",
+   "tracker": null,
+   "bugs": [
+    {
+     "id": "rust-oneringbuf #5",
+     "title": "`UnsafeSyncCell::check_zeroed` reads through any raw pointer",
+     "url": "https://github.com/skilvingr/rust-oneringbuf/issues/5",
+     "date": "2026-12-10",
+     "status": "reported",
+     "kind": "other"
+    },
+    {
+     "id": "orx-split-vec #115",
+     "title": "`SplitVec<_, Linear>::from(Vec)`: `get_ptr` goes out of bounds",
+     "url": "https://github.com/orxfun/orx-split-vec/issues/115",
+     "date": "2026-12-10",
+     "status": "reported",
+     "kind": "other"
+    },
+    {
+     "id": "llguidance #476",
+     "title": "`TokTrie::add_bias`: out-of-bounds write into a small `SimpleVob`",
+     "url": "https://github.com/guidance-ai/llguidance/issues/476",
+     "date": "2026-12-10",
+     "status": "reported",
+     "kind": "other"
+    },
+    {
+     "id": "imbl-sized-chunks #24",
+     "title": "`InlineArray::truncate`: element slice starts at the wrong offset",
+     "url": "https://github.com/jneem/imbl-sized-chunks/issues/24",
+     "date": "2026-12-10",
+     "status": "reported",
+     "kind": "other"
+    },
+    {
+     "id": "stack_collections #5",
+     "title": "`StackVec::clear`, `truncate` and `IntoIter`'s destructor drop elements twice when an element's destructor panics",
+     "url": "https://github.com/OverwrittenCode/stack_collections/issues/5",
+     "date": "2026-11-23",
+     "status": "reported",
+     "kind": "other"
+    },
+    {
+     "id": "stylo #531",
+     "title": "servo_arc: `Arc::from_header_and_iter_alloc` is a safe function that trusts the pointer its closure returns",
+     "url": "https://github.com/servo/stylo/issues/531",
+     "date": "2026-11-22",
+     "status": "reported",
+     "kind": "other"
+    },
+    {
+     "id": "stylo #530",
+     "title": "servo_arc: `ArcBorrow::clone_arc` writes the reference count through a pointer derived from `&T`",
+     "url": "https://github.com/servo/stylo/issues/530",
+     "date": "2026-11-22",
+     "status": "reported",
+     "kind": "other"
+    },
+    {
+     "id": "smallvec #914",
+     "title": "`From<Cow<'_, [Item]>> for SmallVec` keeps the buffer of a `Vec` that is then dropped results dangling reference (use-after-free)",
+     "url": "https://github.com/smallvec/smallvec/issues/914",
+     "date": "2026-11-22",
+     "status": "fixed",
+     "kind": "other"
+    },
+    {
+     "id": "ordered_hash_map #10",
+     "title": "`OrderedHashMap::into_iter` moves `self` after `drop_in_place(&mut self.base)` (undefined behaviour with a hasher that owns a `Box`)",
+     "url": "https://codeberg.org/Kelderon/rs-collections/issues/10",
+     "date": "2026-11-21",
+     "status": "fixed",
+     "kind": "other"
+    },
+    {
+     "id": "solidity #16887",
+     "title": "ICE: `--import-asm-json` does not range-check sub-assembly ids",
+     "url": "https://github.com/argotorg/solidity/issues/16887",
+     "date": "2026-08-01",
+     "status": "reported",
+     "kind": "crash"
+    }
+   ]
+  }
+ ]
+}

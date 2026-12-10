@@ -4,7 +4,8 @@ layout: default
 {%- comment -%}
   Local override of al_folio_core 1.0.11 _layouts/about.liquid. Changes from upstream:
   the "selected publications" section is replaced by the full publication list
-  (_includes/publication_list.liquid) under #publications, enabled with `publications: true`.
+  (_includes/publication_list.liquid) under #publications, enabled with `publications: true`,
+  and a "bug findings" summary linking to /bugs/ is added after it, enabled with `bugs: true`.
 {%- endcomment -%}
 <div class="post">
   <header class="post-header">
@@ -65,6 +66,16 @@ layout: default
     {% if page.publications %}
       <h2 id="publications">publications</h2>
       {% include publication_list.liquid %}
+    {% endif %}
+
+    <!-- Bug findings -->
+    {% if page.bugs %}
+      <h2 id="bugs">
+        <a href="{{ '/bugs/' | relative_url }}" style="color: inherit">bug findings</a>
+      </h2>
+      {% include bug_advisories.liquid %}
+      {% include bug_summary.liquid %}
+      <p><a href="{{ '/bugs/' | relative_url }}">See the full list of reports &rarr;</a></p>
     {% endif %}
 
     <!-- Social -->
