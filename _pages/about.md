@@ -13,7 +13,7 @@ profile:
     <p>kyuwon.cho@skku.edu</p>
 
 publications: true # includes the full publication list from _data/papers.yml
-bugs: true # includes the advisories and per-project bug counts (see /bugs/ for the full list)
+bugs: true # includes the advisories and a link to the full report list at /bugs/
 social: true # includes social icons at the bottom of the page
 
 announcements:

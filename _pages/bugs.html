@@ -2,26 +2,18 @@
 layout: page
 title: Bugs
 permalink: /bugs/
-description: Bugs I have found and reported in compilers, the Linux kernel, and Rust crates.
+description: Bugs I have found and reported in LLVM and GCC, and security advisories assigned to my reports.
 nav: true
 nav_order: 3
 ---
 <p>
-  Bugs I have found and reported upstream, mostly miscompilations (wrong code) and crashes in optimizing compilers, plus
-  memory-safety and soundness bugs in the Linux kernel and Rust crates.
+  Bugs I have found and reported upstream: security advisories, and miscompilations (wrong code) and crashes in LLVM and
+  GCC. Reports closed as invalid, duplicate, or won't-fix are not listed. Last updated on
+  {{ site.data.bugs.last_updated }}.
 </p>
 
 <h2 id="advisories">Advisories</h2>
 {% include bug_advisories.liquid %}
-
-<h2 id="summary">Summary</h2>
-{% include bug_summary.liquid %}
-<p>
-  <em>Reported</em> excludes reports closed as invalid, duplicate, or won't-fix. <em>Confirmed</em> counts reports that a
-  maintainer acknowledged (the <code>confirmed</code> label in LLVM, NEW or ASSIGNED in GCC) plus all fixed ones; trackers
-  without such a state only count fixed reports there. <em>Fixed</em> means resolved as fixed or closed as completed. Last
-  updated on {{ site.data.bugs.last_updated }}.
-</p>
 
 <h2 id="reports">Reports</h2>
 {% include bug_list.liquid %}
