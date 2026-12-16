@@ -4,10 +4,12 @@
 <div class="publications">
   <ol class="bibliography">
     {%- for advisory in site.data.bug_advisories -%}
+      {%- assign badge = advisory.id | split: '-' | first -%}
+      {%- if advisory.badge -%}{%- assign badge = advisory.badge -%}{%- endif -%}
       <li>
         <div class="row">
           <div class="col col-sm-2 abbr">
-            <abbr class="badge rounded w-100">{{ advisory.id | split: '-' | first }}</abbr>
+            <abbr class="badge rounded w-100">{{ badge }}</abbr>
           </div>
           <div id="{{ advisory.id }}" class="col col-sm-10">
             <div class="title">
