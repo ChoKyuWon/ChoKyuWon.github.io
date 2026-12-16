@@ -18,43 +18,51 @@
   badge: CVE-Linux
   url: "https://www.cve.org/CVERecord?id=CVE-2026-146120"
   project: Linux kernel
-  title: "sctp: with stream interleaving, a peer that asks to authenticate I-DATA but not DATA leaves I-DATA chunks marked for AUTH without a key, and <code>sctp_packet_append_chunk()</code> dereferences the NULL key"
+  title: "sctp: NPD"
   year: 2026
   links:
+    Report: "https://lore.kernel.org/netdev/179542222978.3276016.1235014191109840927@gmail.com/"
     Fix: "https://git.kernel.org/stable/c/1ca5a3b4c2350c7b5850d8c12cdb9bfad6f2c8ac"
+    Announcement: "https://lore.kernel.org/linux-cve-announce/2026121605-CVE-2026-146120-ca82@gregkh/"
 
 - id: CVE-2026-146092
   badge: CVE-Linux
   url: "https://www.cve.org/CVERecord?id=CVE-2026-146092"
   project: Linux kernel
-  title: "sctp: a failed <code>sctp_bindx_add()</code> on a bound, listening socket releases its port, clearing <code>bind_hash</code> and leading to NULL dereferences in <code>listen()</code> and <code>accept()</code>"
+  title: "sctp: NPD"
   year: 2026
   links:
+    Report: "https://lore.kernel.org/netdev/179560159232.2963157.3418291084812904092@gmail.com/"
     Fix: "https://git.kernel.org/stable/c/a0c304e6db0f8e54831369725c305808e385e91e"
+    Announcement: "https://lore.kernel.org/linux-cve-announce/2026121600-CVE-2026-146092-dc1e@gregkh/"
 
 - id: CVE-2026-146118
   badge: CVE-Linux
   url: "https://www.cve.org/CVERecord?id=CVE-2026-146118"
   project: Linux kernel
-  title: "tipc: the rekeying interval is converted to milliseconds in 32 bits, so a large interval wraps to a zero delay and the TX rekeying work spins a kworker"
+  title: "tipc: kworker spin"
   year: 2026
   links:
+    Report: "https://lore.kernel.org/netdev/179552107131.1345245.11261172891282782083@gmail.com/"
     Fix: "https://git.kernel.org/stable/c/e2fb9368a41662bc54624f9be87ea8989b109306"
+    Announcement: "https://lore.kernel.org/linux-cve-announce/2026121605-CVE-2026-146118-551f@gregkh/"
 
 - id: CVE-2026-146091
   badge: CVE-Linux
   url: "https://www.cve.org/CVERecord?id=CVE-2026-146091"
   project: Linux kernel
-  title: "vlan: deleting a VLAN device never drops its promisc/allmulti references on the real device, which stays promiscuous or allmulti for good"
+  title: "vlan: refcount leak"
   year: 2026
   links:
+    Report: "https://lore.kernel.org/netdev/179552079831.1290967.13072162433438626338@gmail.com/"
     Fix: "https://git.kernel.org/stable/c/04ca6fe63d63bafec1e97c187c108f2ddf2328ce"
+    Announcement: "https://lore.kernel.org/linux-cve-announce/2026121600-CVE-2026-146091-95b3@gregkh/"
 
 - id: CVE-2026-143493
   badge: CVE-Linux
   url: "https://www.cve.org/CVERecord?id=CVE-2026-143493"
   project: Linux kernel
-  title: "tracing: <code>tracing_buffers_ioctl()</code> calls <code>ring_buffer_map_get_reader()</code> without <code>trace_access_lock()</code>, racing with concurrent ring-buffer readers"
+  title: "tracing: WARNING"
   severity: "CVSS 7.1 (High)"
   year: 2026
   links:
