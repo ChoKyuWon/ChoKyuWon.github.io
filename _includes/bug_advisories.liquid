@@ -57,7 +57,7 @@
 {%- assign prefixes = 'CVE,RUSTSEC' | split: ',' -%}
 {%- for prefix in prefixes -%}
   {%- assign entries = site.data.bug_advisories | where_exp: 'a', 'a.id contains prefix' -%}
-  <details class="bug-list">
+  <details class="bug-list"{% if prefix == 'CVE' %} open{% endif %}>
     <summary>{{ prefix }} ({{ entries.size }})</summary>
     <ul class="advisories">
       {%- for advisory in entries -%}
