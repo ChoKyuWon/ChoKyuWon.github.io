@@ -14,6 +14,83 @@
 #   links     ordered map of "Button label: URL" (optional)
 # =============================================================================
 
+- id: CVE-2026-157681
+  badge: CVE-Linux
+  url: "https://www.cve.org/CVERecord?id=CVE-2026-157681"
+  project: Linux kernel
+  title: "cfg80211: UAF"
+  year: 2026
+  links:
+    Report: "https://lore.kernel.org/linux-wireless/179538423867.2896802.12596731671226623616@gmail.com/"
+    Fix: "https://git.kernel.org/stable/c/a0f515842cdc5fd690b6251ac3a7adf5f79f335a"
+    Announcement: "https://lore.kernel.org/linux-cve-announce/2026122212-CVE-2026-157681-2497@gregkh/"
+
+- id: CVE-2026-157680
+  badge: CVE-Linux
+  url: "https://www.cve.org/CVERecord?id=CVE-2026-157680"
+  project: Linux kernel
+  title: "mac80211: stale state"
+  year: 2026
+  links:
+    Report: "https://lore.kernel.org/linux-wireless/179552107132.1345245.6487482796651760102@gmail.com/"
+    Fix: "https://git.kernel.org/stable/c/35c42b20ac87165c054c582380aa0ff0de8aeb4a"
+    Announcement: "https://lore.kernel.org/linux-cve-announce/2026122212-CVE-2026-157680-ee8f@gregkh/"
+
+- id: CVE-2026-157656
+  badge: CVE-Linux
+  url: "https://www.cve.org/CVERecord?id=CVE-2026-157656"
+  project: Linux kernel
+  title: "ip_gre: infoleak"
+  year: 2026
+  links:
+    Report: "https://lore.kernel.org/netdev/cover.1795755931.git.kyuwoncho18@gmail.com/"
+    Fix: "https://git.kernel.org/stable/c/480e4c7108fbb9f6487ccaf7d3ca1b7cbfbb3224"
+    Announcement: "https://lore.kernel.org/linux-cve-announce/2026122207-CVE-2026-157656-5a1b@gregkh/"
+
+- id: CVE-2026-157655
+  badge: CVE-Linux
+  url: "https://www.cve.org/CVERecord?id=CVE-2026-157655"
+  project: Linux kernel
+  title: "ip6_gre: infoleak"
+  year: 2026
+  links:
+    Report: "https://lore.kernel.org/netdev/cover.1795755931.git.kyuwoncho18@gmail.com/"
+    Fix: "https://git.kernel.org/stable/c/aac2d3a2eb42e55f0e13e42c1d093600a1ef81d4"
+    Announcement: "https://lore.kernel.org/linux-cve-announce/2026122207-CVE-2026-157655-919b@gregkh/"
+
+- id: CVE-2026-157654
+  badge: CVE-Linux
+  url: "https://www.cve.org/CVERecord?id=CVE-2026-157654"
+  project: Linux kernel
+  title: "ip6_gre: infoleak"
+  year: 2026
+  links:
+    Report: "https://lore.kernel.org/netdev/cover.1795755931.git.kyuwoncho18@gmail.com/"
+    Fix: "https://git.kernel.org/stable/c/52c4864252b005693930fad3b4596be78ccee930"
+    Announcement: "https://lore.kernel.org/linux-cve-announce/2026122207-CVE-2026-157654-3a4e@gregkh/"
+
+- id: CVE-2026-157640
+  badge: CVE-Linux
+  url: "https://www.cve.org/CVERecord?id=CVE-2026-157640"
+  project: Linux kernel
+  title: "gtp: WARNING"
+  year: 2026
+  links:
+    Report: "https://lore.kernel.org/netdev/179607412886.627476.9845250289077797086@gmail.com/"
+    Fix: "https://git.kernel.org/stable/c/a9b43e10b3b7747fcd25598537cdbfd0699fbbba"
+    Announcement: "https://lore.kernel.org/linux-cve-announce/2026122204-CVE-2026-157640-e65c@gregkh/"
+
+- id: CVE-2026-157617
+  badge: CVE-Linux
+  url: "https://www.cve.org/CVERecord?id=CVE-2026-157617"
+  project: Linux kernel
+  title: "sctp: sleep in atomic"
+  year: 2026
+  links:
+    Report: "https://lore.kernel.org/all/179634185399.673697.10672277502364413487@skku.edu/"
+    Fix: "https://git.kernel.org/stable/c/c6200c8035ef341800264128530210056f498f15"
+    Announcement: "https://lore.kernel.org/linux-cve-announce/2026122259-CVE-2026-157617-7202@gregkh/"
+
 - id: CVE-2026-146120
   badge: CVE-Linux
   url: "https://www.cve.org/CVERecord?id=CVE-2026-146120"
