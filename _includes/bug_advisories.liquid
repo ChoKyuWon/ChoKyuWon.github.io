@@ -1,5 +1,5 @@
 {%- comment -%}
-  Renders the advisories in _data/bug_advisories.yml as a collapsible, responsive card grid.
+  Renders _data/bug_advisories.yml as one collapsible card grid per id prefix. Add a new prefix to the list below.
 {%- endcomment -%}
 <style>
   .advisories {
@@ -54,26 +54,30 @@
     }
   }
 </style>
-<details class="bug-list">
-  <summary>{{ site.data.bug_advisories.size }} advisories</summary>
-  <ul class="advisories">
-    {%- for advisory in site.data.bug_advisories -%}
-      <li id="{{ advisory.id }}">
-        <a href="{{ advisory.url }}" target="_blank" rel="noopener noreferrer">{{ advisory.id }}</a>
-        <div class="advisory-title">{{ advisory.title }}</div>
-        <div class="advisory-meta">
-          {{ advisory.project }}
-          {%- if advisory.year %}, {{ advisory.year }}{% endif -%}
-          {%- if advisory.severity %}, {{ advisory.severity }}{% endif -%}
-        </div>
-        {%- if advisory.links -%}
-          <div class="advisory-links">
-            {%- for link in advisory.links -%}
-              <a href="{{ link[1] }}" target="_blank" rel="noopener noreferrer">{{ link[0] }}</a>
-            {%- endfor -%}
+{%- assign prefixes = 'CVE,RUSTSEC' | split: ',' -%}
+{%- for prefix in prefixes -%}
+  {%- assign entries = site.data.bug_advisories | where_exp: 'a', 'a.id contains prefix' -%}
+  <details class="bug-list">
+    <summary>{{ prefix }} ({{ entries.size }})</summary>
+    <ul class="advisories">
+      {%- for advisory in entries -%}
+        <li id="{{ advisory.id }}">
+          <a href="{{ advisory.url }}" target="_blank" rel="noopener noreferrer">{{ advisory.id }}</a>
+          <div class="advisory-title">{{ advisory.title }}</div>
+          <div class="advisory-meta">
+            {{ advisory.project }}
+            {%- if advisory.year %}, {{ advisory.year }}{% endif -%}
+            {%- if advisory.severity %}, {{ advisory.severity }}{% endif -%}
           </div>
-        {%- endif -%}
-      </li>
-    {%- endfor -%}
-  </ul>
-</details>
+          {%- if advisory.links -%}
+            <div class="advisory-links">
+              {%- for link in advisory.links -%}
+                <a href="{{ link[1] }}" target="_blank" rel="noopener noreferrer">{{ link[0] }}</a>
+              {%- endfor -%}
+            </div>
+          {%- endif -%}
+        </li>
+      {%- endfor -%}
+    </ul>
+  </details>
+{%- endfor -%}

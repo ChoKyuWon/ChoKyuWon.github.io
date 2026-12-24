@@ -2,18 +2,17 @@
 layout: page
 title: Bugs
 permalink: /bugs/
-description: Bugs I have found and reported in LLVM and GCC, and security advisories assigned to my reports.
+description: Bugs I have found and reported in LLVM and GCC, and the CVE and RUSTSEC IDs assigned to my reports.
 nav: true
 nav_order: 3
 ---
 <p>
-  Bugs I have found and reported upstream: security advisories, and miscompilations (wrong code) and crashes in LLVM and
-  GCC. Reports closed as invalid, duplicate, or won't-fix are not listed. Last updated on
+  Bugs I have found and reported upstream: those with CVE or RUSTSEC IDs, and miscompilations (wrong code) and crashes in
+  LLVM and GCC. Reports closed as invalid, duplicate, or won't-fix are not listed. Last updated on
   {{ site.data.bugs.last_updated }}.
 </p>
 
-<h2 id="advisories">Advisories</h2>
 {% include bug_advisories.liquid %}
 
-<h2 id="reports">Reports</h2>
+<h2 id="reports" class="mt-4">Reports</h2>
 {% include bug_list.liquid %}
