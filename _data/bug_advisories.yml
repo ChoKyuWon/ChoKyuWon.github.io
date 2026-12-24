@@ -133,6 +133,16 @@
     Report: "https://lore.kernel.org/all/179485165154.2547186.6129837870360499372@gmail.com/"
     Fix: "https://git.kernel.org/stable/c/2891516d90b4dc9d41aa55fde08882e40c7c0336"
 
+- id: RUSTSEC-2026-0685
+  url: "https://rustsec.org/advisories/RUSTSEC-2026-0685.html"
+  project: i_triangle (Rust crate)
+  title: "<code>IntTriangle::set_neighbor</code> and <code>remove_neighbor</code> may write out of bounds"
+  severity: "Unsound"
+  year: 2026
+  links:
+    Report: "https://github.com/iShape-Rust/iTriangle/issues/30"
+    Fix: "https://github.com/iShape-Rust/iTriangle/pull/31"
+
 - id: RUSTSEC-2026-0670
   url: "https://rustsec.org/advisories/RUSTSEC-2026-0670.html"
   project: ordered_hash_map (Rust crate)
