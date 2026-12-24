@@ -1,36 +1,76 @@
 {%- comment -%}
-  Renders the advisories in _data/bug_advisories.yml, styled like the publication list.
+  Renders the advisories in _data/bug_advisories.yml as a responsive card grid.
 {%- endcomment -%}
-<div class="publications">
-  <ol class="bibliography">
-    {%- for advisory in site.data.bug_advisories -%}
-      {%- assign badge = advisory.id | split: '-' | first -%}
-      {%- if advisory.badge -%}{%- assign badge = advisory.badge -%}{%- endif -%}
-      <li>
-        <div class="row">
-          <div class="col col-sm-2 abbr">
-            <abbr class="badge rounded w-100">{{ badge }}</abbr>
-          </div>
-          <div id="{{ advisory.id }}" class="col col-sm-10">
-            <div class="title">
-              <a href="{{ advisory.url }}" target="_blank" rel="noopener noreferrer">{{ advisory.id }}</a>
-            </div>
-            <div class="author">{{ advisory.title }}</div>
-            <div class="periodical">
-              <em>{{ advisory.project }}</em>
-              {%- if advisory.year %}, {{ advisory.year }}{% endif -%}
-              {%- if advisory.severity %}, {{ advisory.severity }}{% endif -%}
-            </div>
-            <div class="links">
-              {%- for link in advisory.links -%}
-                <a href="{{ link[1] }}" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener noreferrer">
-                  {{- link[0] -}}
-                </a>
-              {%- endfor -%}
-            </div>
-          </div>
+<style>
+  .advisories {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(15rem, 100%), 1fr));
+    gap: 0.75rem;
+    margin: 0 0 1.5rem;
+    padding: 0;
+    list-style: none;
+  }
+  .advisories > li {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+    min-width: 0;
+    margin: 0;
+    padding: 0.8rem 0.9rem;
+    border: 1px solid var(--global-divider-color);
+    border-radius: 0.5rem;
+    font-size: 0.85rem;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+  }
+  .advisories > li:hover {
+    border-color: var(--global-theme-color);
+  }
+  .advisories .advisory-title {
+    font-size: 1rem;
+    font-weight: 600;
+  }
+  .advisories .advisory-meta {
+    color: var(--global-text-color-light);
+  }
+  .advisories .advisory-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.2rem 0.9rem;
+    margin-top: auto;
+    padding-top: 0.3rem;
+  }
+  @media (max-width: 576px) {
+    .advisories {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.5rem;
+    }
+    .advisories > li {
+      padding: 0.6rem 0.65rem;
+      font-size: 0.8rem;
+    }
+    .advisories .advisory-title {
+      font-size: 0.9rem;
+    }
+  }
+</style>
+<ul class="advisories">
+  {%- for advisory in site.data.bug_advisories -%}
+    <li id="{{ advisory.id }}">
+      <a href="{{ advisory.url }}" target="_blank" rel="noopener noreferrer">{{ advisory.id }}</a>
+      <div class="advisory-title">{{ advisory.title }}</div>
+      <div class="advisory-meta">
+        {{ advisory.project }}
+        {%- if advisory.year %}, {{ advisory.year }}{% endif -%}
+        {%- if advisory.severity %}, {{ advisory.severity }}{% endif -%}
+      </div>
+      {%- if advisory.links -%}
+        <div class="advisory-links">
+          {%- for link in advisory.links -%}
+            <a href="{{ link[1] }}" target="_blank" rel="noopener noreferrer">{{ link[0] }}</a>
+          {%- endfor -%}
         </div>
-      </li>
-    {%- endfor -%}
-  </ol>
-</div>
+      {%- endif -%}
+    </li>
+  {%- endfor -%}
+</ul>

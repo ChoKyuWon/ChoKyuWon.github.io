@@ -5,7 +5,6 @@
 #
 # Fields per entry:
 #   id        advisory identifier
-#   badge     label shown in the badge, e.g. CVE-Linux (optional; defaults to the id prefix)
 #   url       canonical advisory page
 #   project   affected software
 #   title     one-line description of the flaw
@@ -15,7 +14,6 @@
 # =============================================================================
 
 - id: CVE-2026-157681
-  badge: CVE-Linux
   url: "https://www.cve.org/CVERecord?id=CVE-2026-157681"
   project: Linux kernel
   title: "cfg80211: UAF"
@@ -26,7 +24,6 @@
     Announcement: "https://lore.kernel.org/linux-cve-announce/2026122212-CVE-2026-157681-2497@gregkh/"
 
 - id: CVE-2026-157680
-  badge: CVE-Linux
   url: "https://www.cve.org/CVERecord?id=CVE-2026-157680"
   project: Linux kernel
   title: "mac80211: stale state"
@@ -37,7 +34,6 @@
     Announcement: "https://lore.kernel.org/linux-cve-announce/2026122212-CVE-2026-157680-ee8f@gregkh/"
 
 - id: CVE-2026-157656
-  badge: CVE-Linux
   url: "https://www.cve.org/CVERecord?id=CVE-2026-157656"
   project: Linux kernel
   title: "ip_gre: infoleak"
@@ -48,7 +44,6 @@
     Announcement: "https://lore.kernel.org/linux-cve-announce/2026122207-CVE-2026-157656-5a1b@gregkh/"
 
 - id: CVE-2026-157655
-  badge: CVE-Linux
   url: "https://www.cve.org/CVERecord?id=CVE-2026-157655"
   project: Linux kernel
   title: "ip6_gre: infoleak"
@@ -59,7 +54,6 @@
     Announcement: "https://lore.kernel.org/linux-cve-announce/2026122207-CVE-2026-157655-919b@gregkh/"
 
 - id: CVE-2026-157654
-  badge: CVE-Linux
   url: "https://www.cve.org/CVERecord?id=CVE-2026-157654"
   project: Linux kernel
   title: "ip6_gre: infoleak"
@@ -70,7 +64,6 @@
     Announcement: "https://lore.kernel.org/linux-cve-announce/2026122207-CVE-2026-157654-3a4e@gregkh/"
 
 - id: CVE-2026-157640
-  badge: CVE-Linux
   url: "https://www.cve.org/CVERecord?id=CVE-2026-157640"
   project: Linux kernel
   title: "gtp: WARNING"
@@ -81,7 +74,6 @@
     Announcement: "https://lore.kernel.org/linux-cve-announce/2026122204-CVE-2026-157640-e65c@gregkh/"
 
 - id: CVE-2026-157617
-  badge: CVE-Linux
   url: "https://www.cve.org/CVERecord?id=CVE-2026-157617"
   project: Linux kernel
   title: "sctp: sleep in atomic"
@@ -92,7 +84,6 @@
     Announcement: "https://lore.kernel.org/linux-cve-announce/2026122259-CVE-2026-157617-7202@gregkh/"
 
 - id: CVE-2026-146120
-  badge: CVE-Linux
   url: "https://www.cve.org/CVERecord?id=CVE-2026-146120"
   project: Linux kernel
   title: "sctp: NPD"
@@ -103,7 +94,6 @@
     Announcement: "https://lore.kernel.org/linux-cve-announce/2026121605-CVE-2026-146120-ca82@gregkh/"
 
 - id: CVE-2026-146092
-  badge: CVE-Linux
   url: "https://www.cve.org/CVERecord?id=CVE-2026-146092"
   project: Linux kernel
   title: "sctp: NPD"
@@ -114,7 +104,6 @@
     Announcement: "https://lore.kernel.org/linux-cve-announce/2026121600-CVE-2026-146092-dc1e@gregkh/"
 
 - id: CVE-2026-146118
-  badge: CVE-Linux
   url: "https://www.cve.org/CVERecord?id=CVE-2026-146118"
   project: Linux kernel
   title: "tipc: kworker spin"
@@ -125,7 +114,6 @@
     Announcement: "https://lore.kernel.org/linux-cve-announce/2026121605-CVE-2026-146118-551f@gregkh/"
 
 - id: CVE-2026-146091
-  badge: CVE-Linux
   url: "https://www.cve.org/CVERecord?id=CVE-2026-146091"
   project: Linux kernel
   title: "vlan: refcount leak"
@@ -136,7 +124,6 @@
     Announcement: "https://lore.kernel.org/linux-cve-announce/2026121600-CVE-2026-146091-95b3@gregkh/"
 
 - id: CVE-2026-143493
-  badge: CVE-Linux
   url: "https://www.cve.org/CVERecord?id=CVE-2026-143493"
   project: Linux kernel
   title: "tracing: WARNING"
