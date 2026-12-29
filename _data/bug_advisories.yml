@@ -11,6 +11,8 @@
 #   severity  severity or advisory class (optional)
 #   year      integer; year the advisory was published
 #   links     ordered map of "Button label: URL" (optional)
+#             Fix: I wrote the fix (it carries the report). Report: I only reported it; someone else fixed it.
+#             Use one of the two, never both.
 # =============================================================================
 
 - id: CVE-2026-161663
@@ -19,7 +21,6 @@
   title: "tipc: uninit read"
   year: 2026
   links:
-    Report: "https://lore.kernel.org/netdev/179553307368.1670514.4694378910047786259@gmail.com/"
     Fix: "https://git.kernel.org/stable/c/8fe5b963ebd5b51df301f70ce2c686987df3af32"
     Announcement: "https://lore.kernel.org/linux-cve-announce/2026122955-CVE-2026-161663-2630@gregkh/"
 
@@ -30,7 +31,6 @@
   year: 2026
   links:
     Report: "https://lore.kernel.org/bridge/179489219555.3099318.10297266282803881244@gmail.com/"
-    Fix: "https://git.kernel.org/stable/c/da4a53461d46577545bfc6533a2f039e3f525b14"
     Announcement: "https://lore.kernel.org/linux-cve-announce/2026122952-CVE-2026-161649-5a70@gregkh/"
 
 - id: CVE-2026-157747
@@ -39,7 +39,6 @@
   title: "macvlan: UAF"
   year: 2026
   links:
-    Report: "https://lore.kernel.org/netdev/179607207068.562302.5326868635249894085@skku.edu/"
     Fix: "https://git.kernel.org/stable/c/035e8551018552be3eb2fd78c886a0f09d24363e"
     Announcement: "https://lore.kernel.org/linux-cve-announce/2026122955-CVE-2026-157747-65a3@gregkh/"
 
@@ -49,7 +48,6 @@
   title: "tracing: double free"
   year: 2026
   links:
-    Report: "https://lore.kernel.org/linux-trace-kernel/179703903735.1977124.4627732198425535429@skku.edu/"
     Fix: "https://git.kernel.org/stable/c/db29e94eb11396e6981f442777241dc66f65bfe2"
     Announcement: "https://lore.kernel.org/linux-cve-announce/2026122952-CVE-2026-157728-bb46@gregkh/"
 
@@ -59,7 +57,6 @@
   title: "packet: GPF"
   year: 2026
   links:
-    Report: "https://lore.kernel.org/all/179607207060.562302.2730435649142138817@skku.edu/"
     Fix: "https://git.kernel.org/stable/c/a219d9ce3b857f5ee15fd9c410213d24e78a56e4"
     Announcement: "https://lore.kernel.org/linux-cve-announce/2026122950-CVE-2026-157720-977e@gregkh/"
 
@@ -69,7 +66,6 @@
   title: "cfg80211: UAF"
   year: 2026
   links:
-    Report: "https://lore.kernel.org/linux-wireless/179538423867.2896802.12596731671226623616@gmail.com/"
     Fix: "https://git.kernel.org/stable/c/a0f515842cdc5fd690b6251ac3a7adf5f79f335a"
     Announcement: "https://lore.kernel.org/linux-cve-announce/2026122212-CVE-2026-157681-2497@gregkh/"
 
@@ -79,7 +75,6 @@
   title: "mac80211: stale state"
   year: 2026
   links:
-    Report: "https://lore.kernel.org/linux-wireless/179552107132.1345245.6487482796651760102@gmail.com/"
     Fix: "https://git.kernel.org/stable/c/35c42b20ac87165c054c582380aa0ff0de8aeb4a"
     Announcement: "https://lore.kernel.org/linux-cve-announce/2026122212-CVE-2026-157680-ee8f@gregkh/"
 
@@ -89,7 +84,6 @@
   title: "ip_gre: infoleak"
   year: 2026
   links:
-    Report: "https://lore.kernel.org/netdev/cover.1795755931.git.kyuwoncho18@gmail.com/"
     Fix: "https://git.kernel.org/stable/c/480e4c7108fbb9f6487ccaf7d3ca1b7cbfbb3224"
     Announcement: "https://lore.kernel.org/linux-cve-announce/2026122207-CVE-2026-157656-5a1b@gregkh/"
 
@@ -99,7 +93,6 @@
   title: "ip6_gre: infoleak"
   year: 2026
   links:
-    Report: "https://lore.kernel.org/netdev/cover.1795755931.git.kyuwoncho18@gmail.com/"
     Fix: "https://git.kernel.org/stable/c/aac2d3a2eb42e55f0e13e42c1d093600a1ef81d4"
     Announcement: "https://lore.kernel.org/linux-cve-announce/2026122207-CVE-2026-157655-919b@gregkh/"
 
@@ -109,7 +102,6 @@
   title: "ip6_gre: infoleak"
   year: 2026
   links:
-    Report: "https://lore.kernel.org/netdev/cover.1795755931.git.kyuwoncho18@gmail.com/"
     Fix: "https://git.kernel.org/stable/c/52c4864252b005693930fad3b4596be78ccee930"
     Announcement: "https://lore.kernel.org/linux-cve-announce/2026122207-CVE-2026-157654-3a4e@gregkh/"
 
@@ -119,7 +111,6 @@
   title: "gtp: WARNING"
   year: 2026
   links:
-    Report: "https://lore.kernel.org/netdev/179607412886.627476.9845250289077797086@gmail.com/"
     Fix: "https://git.kernel.org/stable/c/a9b43e10b3b7747fcd25598537cdbfd0699fbbba"
     Announcement: "https://lore.kernel.org/linux-cve-announce/2026122204-CVE-2026-157640-e65c@gregkh/"
 
@@ -129,7 +120,6 @@
   title: "sctp: sleep in atomic"
   year: 2026
   links:
-    Report: "https://lore.kernel.org/all/179634185399.673697.10672277502364413487@skku.edu/"
     Fix: "https://git.kernel.org/stable/c/c6200c8035ef341800264128530210056f498f15"
     Announcement: "https://lore.kernel.org/linux-cve-announce/2026122259-CVE-2026-157617-7202@gregkh/"
 
@@ -139,7 +129,6 @@
   title: "sctp: NPD"
   year: 2026
   links:
-    Report: "https://lore.kernel.org/netdev/179542222978.3276016.1235014191109840927@gmail.com/"
     Fix: "https://git.kernel.org/stable/c/1ca5a3b4c2350c7b5850d8c12cdb9bfad6f2c8ac"
     Announcement: "https://lore.kernel.org/linux-cve-announce/2026121605-CVE-2026-146120-ca82@gregkh/"
 
@@ -149,7 +138,6 @@
   title: "sctp: NPD"
   year: 2026
   links:
-    Report: "https://lore.kernel.org/netdev/179560159232.2963157.3418291084812904092@gmail.com/"
     Fix: "https://git.kernel.org/stable/c/a0c304e6db0f8e54831369725c305808e385e91e"
     Announcement: "https://lore.kernel.org/linux-cve-announce/2026121600-CVE-2026-146092-dc1e@gregkh/"
 
@@ -159,7 +147,6 @@
   title: "tipc: kworker spin"
   year: 2026
   links:
-    Report: "https://lore.kernel.org/netdev/179552107131.1345245.11261172891282782083@gmail.com/"
     Fix: "https://git.kernel.org/stable/c/e2fb9368a41662bc54624f9be87ea8989b109306"
     Announcement: "https://lore.kernel.org/linux-cve-announce/2026121605-CVE-2026-146118-551f@gregkh/"
 
@@ -169,7 +156,6 @@
   title: "vlan: refcount leak"
   year: 2026
   links:
-    Report: "https://lore.kernel.org/netdev/179552079831.1290967.13072162433438626338@gmail.com/"
     Fix: "https://git.kernel.org/stable/c/04ca6fe63d63bafec1e97c187c108f2ddf2328ce"
     Announcement: "https://lore.kernel.org/linux-cve-announce/2026121600-CVE-2026-146091-95b3@gregkh/"
 
@@ -181,7 +167,7 @@
   year: 2026
   links:
     Report: "https://lore.kernel.org/all/179485165154.2547186.6129837870360499372@gmail.com/"
-    Fix: "https://git.kernel.org/stable/c/2891516d90b4dc9d41aa55fde08882e40c7c0336"
+    Announcement: "https://lore.kernel.org/linux-cve-announce/2026120700-CVE-2026-143493-de03@gregkh/"
 
 - id: RUSTSEC-2026-0685
   url: "https://rustsec.org/advisories/RUSTSEC-2026-0685.html"
@@ -191,7 +177,6 @@
   year: 2026
   links:
     Report: "https://github.com/iShape-Rust/iTriangle/issues/30"
-    Fix: "https://github.com/iShape-Rust/iTriangle/pull/31"
 
 - id: RUSTSEC-2026-0670
   url: "https://rustsec.org/advisories/RUSTSEC-2026-0670.html"
