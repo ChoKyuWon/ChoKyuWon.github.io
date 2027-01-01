@@ -200,7 +200,7 @@
 - id: CVE-2026-143493
   url: "https://www.cve.org/CVERecord?id=CVE-2026-143493"
   project: Linux kernel
-  title: "tracing: WARNING"
+  title: "tracing: OOB read"
   severity: "CVSS 7.1 (High)"
   year: 2026
   links:
