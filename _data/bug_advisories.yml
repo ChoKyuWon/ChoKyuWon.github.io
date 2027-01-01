@@ -15,6 +15,42 @@
 #             Use one of the two, never both.
 # =============================================================================
 
+- id: CVE-2026-161730
+  url: "https://www.cve.org/CVERecord?id=CVE-2026-161730"
+  project: Linux kernel
+  title: "ipv6: uninit read"
+  year: 2026
+  links:
+    Fix: "https://git.kernel.org/stable/c/5e16fbd6c96b58d0684cf4f08c309cd114b66283"
+    Announcement: "https://lore.kernel.org/linux-cve-announce/2026122905-CVE-2026-161730-5928@gregkh/"
+
+- id: CVE-2026-161728
+  url: "https://www.cve.org/CVERecord?id=CVE-2026-161728"
+  project: Linux kernel
+  title: "tipc: uninit read"
+  year: 2026
+  links:
+    Fix: "https://git.kernel.org/stable/c/b978a3a745a650488570a957256f9c1d06621bf7"
+    Announcement: "https://lore.kernel.org/linux-cve-announce/2026122904-CVE-2026-161728-6b4f@gregkh/"
+
+- id: CVE-2026-161706
+  url: "https://www.cve.org/CVERecord?id=CVE-2026-161706"
+  project: Linux kernel
+  title: "ipv6: WARNING"
+  year: 2026
+  links:
+    Fix: "https://git.kernel.org/stable/c/fad0d57b12f6979bc0127f0a4f704c6d7177ca78"
+    Announcement: "https://lore.kernel.org/linux-cve-announce/2026122954-CVE-2026-161706-b352@gregkh/"
+
+- id: CVE-2026-161704
+  url: "https://www.cve.org/CVERecord?id=CVE-2026-161704"
+  project: Linux kernel
+  title: "tipc: uninit read"
+  year: 2026
+  links:
+    Fix: "https://git.kernel.org/stable/c/a459df8f58b768e97b3916c2fe1b448c423ed46f"
+    Announcement: "https://lore.kernel.org/linux-cve-announce/2026122953-CVE-2026-161704-ae5b@gregkh/"
+
 - id: CVE-2026-161663
   url: "https://www.cve.org/CVERecord?id=CVE-2026-161663"
   project: Linux kernel
@@ -37,6 +73,7 @@
   url: "https://www.cve.org/CVERecord?id=CVE-2026-157747"
   project: Linux kernel
   title: "macvlan: UAF"
+  severity: "CVSS 7.8 (High)"
   year: 2026
   links:
     Fix: "https://git.kernel.org/stable/c/035e8551018552be3eb2fd78c886a0f09d24363e"
@@ -46,6 +83,7 @@
   url: "https://www.cve.org/CVERecord?id=CVE-2026-157728"
   project: Linux kernel
   title: "tracing: double free"
+  severity: "CVSS 7.0 (High)"
   year: 2026
   links:
     Fix: "https://git.kernel.org/stable/c/db29e94eb11396e6981f442777241dc66f65bfe2"
